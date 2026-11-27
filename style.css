@@ -21,7 +21,7 @@
   --sans:     'DM Sans', system-ui, sans-serif;
   --headline: 'Sora', system-ui, sans-serif;
 
-  --fs-xs:   0.75rem;
+  --fs-xs:   0.8125rem;
   --fs-sm:   0.875rem;
   --fs-base: 1.0625rem;
   --fs-lg:   1.25rem;
@@ -217,8 +217,10 @@ h1, h2, h3, h4 {
 }
 .nav-drawer-close:hover { color: var(--accent); }
 
-.nav-drawer-links { display: flex; flex-direction: column; gap: 1.5rem; }
+.nav-drawer-links { display: flex; flex-direction: column; gap: 0.5rem; }
 .nav-drawer-links a {
+  display: block;
+  padding: 0.25rem 0;
   font-family: var(--headline);
   font-size: 1.5rem;
   font-weight: 700;
@@ -588,8 +590,8 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
   font-family: var(--mono);
   font-size: 0.8125rem;
   color: var(--text-secondary);
-  border: 1px solid var(--border);
-  border-radius: 6px;
+  background: rgba(150, 158, 170, 0.08);
+  border-radius: 4px;
   padding: 0.25rem 0.6rem;
 }
 

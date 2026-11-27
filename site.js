@@ -17,7 +17,9 @@
   document.querySelector('.nav-overlay').addEventListener('click', function () { setOpen(false); });
   drawer.querySelectorAll('a').forEach(function (a) {
     a.addEventListener('click', function () {
+      // Not setOpen(false): returning focus to the button would fight the anchor scroll.
       body.classList.remove('nav-open');
+      inertTargets.forEach(function (el) { el.removeAttribute('inert'); });
       openBtn.setAttribute('aria-expanded', 'false');
     });
   });
