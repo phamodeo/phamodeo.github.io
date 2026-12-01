@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Favicon source, Pedro Amodeo</title>
+  <!--
+    Source for favicon-32.png, favicon-192.png and apple-touch-icon.png:
+    a light Sora P on the page background. Render each size with headless
+    Chrome, transparent background, window size = icon size:
+
+    chrome --headless=new --hide-scrollbars --default-background-color=00000000 --window-size=32,32 --screenshot=favicon-32.png "favicon.html?s=32"
+    chrome --headless=new --hide-scrollbars --default-background-color=00000000 --window-size=192,192 --screenshot=favicon-192.png "favicon.html?s=192"
+    chrome --headless=new --hide-scrollbars --window-size=180,180 --screenshot=apple-touch-icon.png "favicon.html?s=180&square=1"
+
+    The apple-touch icon is a full square: iOS rounds the corners itself and
+    fills any transparency with black.
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700&display=block" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+    .icon {
+      --s: 192px;
+      width: var(--s);
+      height: var(--s);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #2C313B;           /* --bg-primary */
+      border-radius: calc(var(--s) * 0.1667);
+      color: #F7F5F8;                /* --text-primary */
+      font-family: 'Sora', sans-serif;
+      font-weight: 700;
+      font-size: calc(var(--s) * 0.67);
+      line-height: 1;
+    }
+    .icon.square { border-radius: 0; }
+    .icon span { transform: translate(0, calc(var(--s) * 0.01)); }
+    /* At tab size the glyph snaps a pixel high; nudge it back to center */
+    .icon.small span { transform: translate(0, 1px); }
+  </style>
+</head>
+<body>
+  <div class="icon"><span>P</span></div>
+  <script>
+    var q = new URLSearchParams(location.search);
+    var el = document.querySelector('.icon');
+    if (q.get('s')) el.style.setProperty('--s', q.get('s') + 'px');
+    if (q.get('square')) el.classList.add('square');
+    if (+q.get('s') <= 48) el.classList.add('small');
+  </script>
+</body>
+</html>
