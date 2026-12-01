@@ -291,7 +291,8 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
   object-fit: cover;
   border-radius: 20px;
   border: 1px solid var(--border-strong);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  /* Soft rose halo: the photo background is gunmetal, like the page, so it needs a lift */
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35), 0 0 80px rgba(228, 137, 160, 0.18);
   background: var(--bg-secondary);
 }
 
@@ -695,7 +696,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
 
   .hero-main { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
   .hero { padding-top: 2rem; }
-  .hero-photo { order: -1; width: 120px; border-radius: 16px; box-shadow: none; }
+  .hero-photo { order: -1; width: 120px; border-radius: 16px; box-shadow: 0 0 80px rgba(228, 137, 160, 0.18); }
 
   .case--featured { grid-template-columns: minmax(0, 1fr); }
   .case-photo { min-height: 0; height: auto; aspect-ratio: 4 / 3; }
