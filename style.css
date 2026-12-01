@@ -5,7 +5,7 @@
 
 /* === 1. TOKENS === */
 :root {
-  --bg-primary:     #282C34;
+  --bg-primary:     #2C313B;
   --bg-secondary:   #1E2229;
   --bg-high:        #3A404A;
   --border:         rgba(150, 158, 170, 0.18);
@@ -104,7 +104,7 @@ h1, h2, h3, h4 {
   top: 0;
   z-index: 100;
   height: var(--header-h);
-  background: rgba(40, 44, 52, 0.85);
+  background: rgba(44, 49, 59, 0.85);
   backdrop-filter: saturate(140%) blur(10px);
   -webkit-backdrop-filter: saturate(140%) blur(10px);
   border-bottom: 1px solid var(--border);
@@ -291,8 +291,8 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
   object-fit: cover;
   border-radius: 20px;
   border: 1px solid var(--border-strong);
-  /* Soft rose halo: the photo background is gunmetal, like the page, so it needs a lift */
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35), 0 0 80px rgba(228, 137, 160, 0.18);
+  /* Soft neutral halo: the photo background is gunmetal like the page, so it needs a lift. Gray, not rose: rose over gunmetal reads purple */
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35), 0 0 80px rgba(150, 158, 170, 0.16);
   background: var(--bg-secondary);
 }
 
@@ -696,7 +696,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
 
   .hero-main { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
   .hero { padding-top: 2rem; }
-  .hero-photo { order: -1; width: 120px; border-radius: 16px; box-shadow: 0 0 80px rgba(228, 137, 160, 0.18); }
+  .hero-photo { order: -1; width: 120px; border-radius: 16px; box-shadow: 0 0 80px rgba(150, 158, 170, 0.16); }
 
   .case--featured { grid-template-columns: minmax(0, 1fr); }
   .case-photo { min-height: 0; height: auto; aspect-ratio: 4 / 3; }
