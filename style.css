@@ -15,6 +15,7 @@
   --accent-dim:     rgba(228, 137, 160, 0.10);
   --text-primary:   #F7F5F8;
   --text-secondary: #969EAA;
+  --text-body:      #ADB3BE; /* long-form paragraphs; secondary stays for captions, dates, labels */
 
   --mono:     'Geist Mono', ui-monospace, monospace;
   --sans:     'DM Sans', system-ui, sans-serif;
@@ -169,8 +170,8 @@ h1, h2, h3, h4 {
   flex-direction: column;
   justify-content: center;
   gap: 5px;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   padding: 0 10px;
   border: 1px solid var(--border-strong);
   border-radius: 8px;
@@ -253,7 +254,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
 
 .section-lede {
   margin-top: 0.75rem;
-  color: var(--text-secondary);
+  color: var(--text-body);
   max-width: 52ch;
 }
 
@@ -322,7 +323,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
 
 .hero-bio {
   max-width: 58ch;
-  color: var(--text-secondary);
+  color: var(--text-body);
   font-size: 1.125rem;
   margin-bottom: var(--space-4);
 }
@@ -458,7 +459,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
 .case--featured::before { z-index: 1; }
 
 .case p:not(.case-kicker):not(.case-outcome) {
-  color: var(--text-secondary);
+  color: var(--text-body);
   font-size: 0.975rem;
 }
 
@@ -546,7 +547,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
 }
 
 .role-desc {
-  color: var(--text-secondary);
+  color: var(--text-body);
   font-size: 0.975rem;
   margin-bottom: 0.85rem;
 }
@@ -557,7 +558,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
 .bullets li {
   position: relative;
   padding-left: 1.1rem;
-  color: var(--text-secondary);
+  color: var(--text-body);
   font-size: 0.975rem;
 }
 
@@ -720,6 +721,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
   :root {
     --text-primary: #000;
     --text-secondary: #333;
+    --text-body: #333;
     --bg-primary: #fff;
     --bg-secondary: #fff;
     --border: #ddd;
@@ -777,7 +779,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
 
 .cs-summary {
   font-size: 1.2rem;
-  color: var(--text-secondary);
+  color: var(--text-body);
   max-width: 60ch;
   margin-bottom: var(--space-4);
 }
@@ -819,7 +821,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
 .cs-body section { padding: 0 0 var(--space-5); border-top: none; }
 .cs-body section + section { border-top: none; }
 .cs-body h2 { font-size: 1.5rem; margin-bottom: var(--space-2); }
-.cs-body p { color: var(--text-secondary); max-width: var(--measure); }
+.cs-body p { color: var(--text-body); max-width: var(--measure); }
 .cs-body p + p { margin-top: 0.85rem; }
 
 .cs-steps { counter-reset: step; display: flex; flex-direction: column; gap: var(--space-3); }
@@ -849,7 +851,7 @@ section + section { border-top: 1px solid rgba(150, 158, 170, 0.1); }
   color: var(--text-primary);
   margin-bottom: 0.25rem;
 }
-.cs-outcomes li span { display: block; font-size: 1rem; color: var(--text-secondary); line-height: 1.55; }
+.cs-outcomes li span { display: block; font-size: 1rem; color: var(--text-body); line-height: 1.55; }
 .cs-outcomes li {
   font-size: 1.125rem;
   padding: var(--space-2) var(--space-3);
