@@ -11,6 +11,8 @@
   <link rel="canonical" href="https://phamodeo.com.br/">
 
   <!-- Open Graph (LinkedIn, WhatsApp, Slack previews) -->
+  <meta property="og:site_name" content="Pedro Amodeo">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Pedro Amodeo | Translating Tech into Growth">
   <meta property="og:description" content="Client Success Technical Manager at Fever. Selected cases in enterprise commerce, AI diagnostics, and technical launches.">
   <meta property="og:type" content="website">
@@ -25,19 +27,63 @@
   <meta name="twitter:title" content="Pedro Amodeo | Translating Tech into Growth">
   <meta name="twitter:description" content="Client Success Technical Manager at Fever. Selected cases in enterprise commerce, AI diagnostics, and technical launches.">
   <meta name="twitter:image" content="https://phamodeo.com.br/og-image.png?v=5">
+  <meta name="twitter:image:alt" content="Pedro Amodeo, Client Success Technical Manager at Fever. Translating Tech into Growth.">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Pedro Amodeo",
-    "url": "https://phamodeo.com.br/",
-    "jobTitle": "Client Success Technical Manager",
-    "worksFor": { "@type": "Organization", "name": "Fever" },
-    "address": { "@type": "PostalAddress", "addressLocality": "São Paulo", "addressCountry": "BR" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidade Presbiteriana Mackenzie" },
-    "knowsLanguage": ["pt", "en", "es", "it"],
-    "sameAs": ["https://www.linkedin.com/in/phamodeo/"]
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://phamodeo.com.br/#person",
+        "name": "Pedro Amodeo",
+        "alternateName": "Pedro Henrique Bento Amodeo",
+        "url": "https://phamodeo.com.br/",
+        "image": "https://phamodeo.com.br/img/pedro-amodeo.webp",
+        "jobTitle": "Client Success Technical Manager",
+        "description": "Client Success Technical Manager at Fever in São Paulo, Brazil, combining technical execution, AI-assisted diagnostics, and C-level enterprise account ownership across live entertainment and composable commerce.",
+        "worksFor": { "@type": "Organization", "name": "Fever" },
+        "address": { "@type": "PostalAddress", "addressLocality": "São Paulo", "addressCountry": "BR" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidade Presbiteriana Mackenzie" },
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Commerce Management Certification, Level 2",
+          "credentialCategory": "certification",
+          "recognizedBy": { "@type": "Organization", "name": "EICOM Institute and VTEX Academy" }
+        },
+        "knowsLanguage": ["pt", "en", "es", "it"],
+        "knowsAbout": [
+          "Customer Success",
+          "Enterprise SaaS",
+          "Partner Management",
+          "Launch Readiness and PMO",
+          "Composable Commerce",
+          "VTEX IO",
+          "AI Agents for Diagnostics",
+          "Technical Escalation"
+        ],
+        "sameAs": ["https://www.linkedin.com/in/phamodeo/"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://phamodeo.com.br/#website",
+        "url": "https://phamodeo.com.br/",
+        "name": "Pedro Amodeo",
+        "description": "Portfolio, enterprise case studies, and resume of Pedro Amodeo.",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://phamodeo.com.br/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://phamodeo.com.br/#profile",
+        "url": "https://phamodeo.com.br/",
+        "name": "Pedro Amodeo | Translating Tech into Growth",
+        "inLanguage": "en",
+        "dateModified": "2026-12-30",
+        "isPartOf": { "@id": "https://phamodeo.com.br/#website" },
+        "mainEntity": { "@id": "https://phamodeo.com.br/#person" }
+      }
+    ]
   }
   </script>
 

@@ -1,3 +1,38 @@
 User-agent: *
 Allow: /
+Disallow: /favicon.html
+Disallow: /og-image.html
+Disallow: /tools/
+
+# Explicit welcome for AI search and citation crawlers (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /favicon.html
+Disallow: /og-image.html
+Disallow: /tools/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /favicon.html
+Disallow: /og-image.html
+Disallow: /tools/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /favicon.html
+Disallow: /og-image.html
+Disallow: /tools/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /favicon.html
+Disallow: /og-image.html
+Disallow: /tools/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /favicon.html
+Disallow: /og-image.html
+Disallow: /tools/
+
 Sitemap: https://phamodeo.com.br/sitemap.xml

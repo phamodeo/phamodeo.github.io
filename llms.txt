@@ -1,0 +1,33 @@
+# Pedro Amodeo
+
+> Client Success Technical Manager at Fever in São Paulo, Brazil. Translating Tech into Growth across enterprise SaaS, live-entertainment launches, composable commerce, AI-assisted diagnostics, and C-level account ownership.
+
+## Summary
+
+Pedro Amodeo works at the intersection of technical execution and commercial account ownership. Currently Client Success Technical Manager at Fever supporting technical readiness, launch governance, and cross-functional coordination for sports and live-entertainment partners in Brazil. Previously Customer Success Manager and Field Software Engineer at VTEX (selected for the Digital Commerce Specialist Program), and Operations Analyst in Revenue Operations and Growth at Voxus Mídia.
+
+- Location: São Paulo, Brazil
+- Languages: Portuguese (native), English (bilingual), Spanish (conversational), Italian (conversational)
+- Education: Bachelor's degree in Economics, Universidade Presbiteriana Mackenzie
+- Certification: Commerce Management Certification, Level 2 (EICOM Institute, VTEX Academy, 2026)
+- Website: https://phamodeo.com.br/
+- LinkedIn: https://www.linkedin.com/in/phamodeo/
+- Contact: pedro.amodeo@outlook.com
+
+## Primary Pages
+
+- [Home & Portfolio](https://phamodeo.com.br/): Positioning, how Pedro works, selected case studies, career timeline, skills, education, and contact.
+- [Resume (Web)](https://phamodeo.com.br/resume): Two-page structured CV matching the portfolio.
+- [Resume (PDF)](https://phamodeo.com.br/resume.pdf): Printable two-page PDF resume.
+
+## Selected Case Studies
+
+- [Finding why carts failed, with an AI agent](https://phamodeo.com.br/cases/ai-agent.html): Built a Claude Code diagnostic agent with an explicit account context file that cross-referenced tens of thousands of failed cart items against live logistics APIs. Reduced a two-day manual investigation to hours and identified logistics configuration (not stock) as the root cause; fix landed the same day and held through a month of follow-up. Presented at Claude Meetup Rio #5 (June 2026).
+- [From support tickets to a product map](https://phamodeo.com.br/cases/support-tickets.html): Reclassified a full quarter of free-text support tickets from top-tier enterprise accounts into about twenty product verticals, then ran independent claim-by-claim fact-checking. Revealed that top-tier accounts opened several times more marketplace tickets than average; Product leadership took the ranked map to Engineering for diagnosis.
+- [A global retailer's first digital waitlist launch](https://phamodeo.com.br/cases/waitlist-launch.html): Took end-to-end ownership of a high-visibility digital waitlist launch, staying on site as the single-step escalation bridge to Engineering instead of tying up a full-day war room. Sales ran several times above normal peak on day one with a launch-day display issue fixed on the spot, closing the quarter with double-digit growth in revenue and average order value.
+
+## Core Expertise
+
+- Customer success and accounts: Account ownership, renewal and expansion, churn mitigation, executive stakeholders, QBRs, account planning, launch readiness and PMO, engineering escalation, onboarding and enablement.
+- Commerce and live-entertainment platforms: Fever, VTEX IO, FastStore, composable and headless commerce, Intelligent Search, OMS and logistics, marketplace integrations, solution design, REST APIs, GraphQL.
+- Diagnostics, data, and AI: OpenSearch, Grafana, SQL, Looker Studio, Google Analytics, fraud prevention, Claude Code, AI agents for account diagnostics, Google Apps Script, Postman.
