@@ -7,7 +7,7 @@
   var closeBtn = document.querySelector('.nav-drawer-close');
   var drawer = document.getElementById('nav-drawer');
   var overlay = document.querySelector('.nav-overlay');
-  var inertTargets = document.querySelectorAll('.site-header, main, footer');
+  var inertTargets = document.querySelectorAll('.site-header, main, footer, .mobile-bar');
 
   if (openBtn && closeBtn && drawer && overlay) {
     function setOpen(open) {
@@ -35,7 +35,7 @@
 
   // 2. Editorial reading progress hairline + top/bottom nav state guard.
   var progressBar = document.querySelector('.read-progress');
-  var navLinks = document.querySelectorAll('.site-nav a');
+  var navLinks = document.querySelectorAll('.site-nav a, .nav-drawer-links a, .mobile-bar a[href^="#"]');
   var isHome = !body.classList.contains('case-page');
 
   function setActiveNav(href) {
@@ -73,7 +73,7 @@
   }, { passive: true });
   handleScroll();
 
-  // 3. Expandable earlier experience rows (Voxus Mídia, Pluxee) with inert sync.
+  // 3. Expandable earlier experience rows (Voxus Mídia, Pluxee) + mobile-collapsible VTEX with inert sync.
   document.querySelectorAll('.employer-expand').forEach(function (item) {
     var btn = item.querySelector('.employer-toggle');
     var panel = item.querySelector('.employer-panel');
@@ -86,6 +86,82 @@
       panel.toggleAttribute('inert', !open);
     });
   });
+
+  var mobileMq = window.matchMedia ? window.matchMedia('(max-width: 860px)') : null;
+  document.querySelectorAll('.employer--mobile-collapsible').forEach(function (item) {
+    var btn = item.querySelector('.employer-mobile-toggle');
+    var panel = item.querySelector('.employer-mobile-panel');
+    if (!btn || !panel) return;
+
+    function syncMobileCollapsible() {
+      var isMobile = mobileMq ? mobileMq.matches : window.innerWidth <= 860;
+      if (isMobile) {
+        var open = item.classList.contains('is-open');
+        btn.setAttribute('aria-expanded', String(open));
+        panel.setAttribute('aria-hidden', String(!open));
+        panel.toggleAttribute('inert', !open);
+      } else {
+        panel.removeAttribute('aria-hidden');
+        panel.removeAttribute('inert');
+      }
+    }
+
+    btn.addEventListener('click', function () {
+      item.classList.toggle('is-open');
+      syncMobileCollapsible();
+    });
+
+    if (mobileMq && mobileMq.addEventListener) {
+      mobileMq.addEventListener('change', syncMobileCollapsible);
+    } else if (mobileMq && mobileMq.addListener) {
+      mobileMq.addListener(syncMobileCollapsible);
+    }
+    syncMobileCollapsible();
+  });
+
+  // 3b. Mobile bottom sheet for Case Study Chapters.
+  var chapterTrigger = document.querySelector('[data-chapter-sheet-toggle]');
+  var chapterSheet = document.getElementById('chapter-sheet');
+  var chapterOverlay = document.querySelector('.chapter-sheet-overlay');
+  var chapterClose = document.querySelector('.chapter-sheet-close');
+  var chapterActiveLabel = document.querySelector('[data-chapter-active-label]');
+
+  if (chapterTrigger && chapterSheet && chapterOverlay) {
+    function setChapterSheetOpen(open) {
+      body.classList.toggle('chapter-sheet-open', open);
+      chapterTrigger.setAttribute('aria-expanded', String(open));
+      chapterSheet.setAttribute('aria-hidden', String(!open));
+      chapterSheet.toggleAttribute('inert', !open);
+      if (open) {
+        setTimeout(function () {
+          var current = chapterSheet.querySelector('a[aria-current="true"]') || chapterSheet.querySelector('a');
+          if (current) current.focus();
+        }, 60);
+      } else {
+        chapterTrigger.focus();
+      }
+    }
+
+    chapterSheet.toggleAttribute('inert', true);
+    chapterTrigger.addEventListener('click', function () {
+      setChapterSheetOpen(!body.classList.contains('chapter-sheet-open'));
+    });
+    if (chapterClose) {
+      chapterClose.addEventListener('click', function () { setChapterSheetOpen(false); });
+    }
+    chapterOverlay.addEventListener('click', function () { setChapterSheetOpen(false); });
+    chapterSheet.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        body.classList.remove('chapter-sheet-open');
+        chapterTrigger.setAttribute('aria-expanded', 'false');
+        chapterSheet.setAttribute('aria-hidden', 'true');
+        chapterSheet.toggleAttribute('inert', true);
+      });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && body.classList.contains('chapter-sheet-open')) setChapterSheetOpen(false);
+    });
+  }
 
   // 4. Quick copy-email feedback (home and case pages).
   if (navigator.clipboard) {
@@ -137,15 +213,23 @@
     titleObserver.observe(csTitle);
   }
 
-  var railLinks = document.querySelectorAll('.cs-rail a');
+  var railLinks = document.querySelectorAll('.cs-rail a, .chapter-sheet-links a');
   if ('IntersectionObserver' in window && railLinks.length) {
     var railObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
+        var activeTitle = '';
         railLinks.forEach(function (link) {
-          if (link.getAttribute('href') === '#' + entry.target.id) link.setAttribute('aria-current', 'true');
-          else link.removeAttribute('aria-current');
+          if (link.getAttribute('href') === '#' + entry.target.id) {
+            link.setAttribute('aria-current', 'true');
+            if (!activeTitle) activeTitle = link.textContent.trim();
+          } else {
+            link.removeAttribute('aria-current');
+          }
         });
+        if (chapterActiveLabel && activeTitle) {
+          chapterActiveLabel.textContent = activeTitle;
+        }
       });
     }, { rootMargin: '-25% 0px -60% 0px' });
     document.querySelectorAll('[data-chapter]').forEach(function (sec) { railObserver.observe(sec); });

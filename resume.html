@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Pedro Amodeo - Resume</title>
   <meta name="description" content="Resume of Pedro Amodeo, Client Success Technical Manager at Fever. Same data as the site, laid out as a two-page CV.">
   <meta name="author" content="Pedro Amodeo">
@@ -56,24 +56,28 @@
       align-items: center;
       justify-content: space-between;
       gap: 1rem;
-      padding: 0.7rem 1rem;
+      padding: calc(0.7rem + env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) 0.7rem max(1rem, env(safe-area-inset-left));
       background: var(--bar);
       color: #fff;
       font-size: 0.9rem;
     }
     .bar-left { display: flex; align-items: center; gap: 1rem; }
-    .bar a, .bar button { color: #fff; font: inherit; }
+    .bar a, .bar button { color: #fff; font: inherit; touch-action: manipulation; }
     .bar-back { opacity: 0.8; display: inline-flex; align-items: center; min-height: 44px; margin: -5px 0; }
     .bar-back:hover { opacity: 1; color: var(--accent); }
     .bar-note { opacity: 0.75; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.75rem; }
     .bar .bar-print {
       cursor: pointer;
-      padding: 0.5rem 1rem;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 1rem;
       border: 1px solid transparent;
       border-radius: 4px;
       background: var(--accent);
       color: var(--bar);
       font-weight: 700;
+      white-space: nowrap;
     }
     .bar-print:hover { filter: brightness(1.08); }
     .bar-print:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
@@ -87,8 +91,21 @@
       background: var(--paper);
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.14);
     }
-    @media (max-width: 8.5in) {
-      .sheet { margin: 0; padding: 0.6in 0.5in; box-shadow: none; }
+    @media screen and (max-width: 8.5in) {
+      .sheet { margin: 0; padding: 0.5in 0.45in; box-shadow: none; }
+    }
+    @media screen and (max-width: 640px) {
+      body { font-size: 10.5pt; line-height: 15pt; }
+      .bar-note { display: none; }
+      .sheet {
+        padding: 1.5rem max(1.15rem, env(safe-area-inset-left)) calc(2.25rem + env(safe-area-inset-bottom)) max(1.15rem, env(safe-area-inset-right));
+      }
+      .name { font-size: 19pt; line-height: 22pt; }
+      .summary { line-height: 15.5pt; }
+      .dated { flex-wrap: wrap; gap: 0.1rem 0.75rem; }
+      ul.bullets { padding-left: 1.1rem; }
+      ul.bullets li { margin-top: 4pt; }
+      ul.bullets li::before { left: -0.85rem; }
     }
 
     /* Header */

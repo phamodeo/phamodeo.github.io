@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Pedro Amodeo | Translating Tech into Growth</title>
   <meta name="description" content="Client Success Technical Manager at Fever. Selected cases in enterprise commerce, AI diagnostics, and technical launches.">
   <meta name="author" content="Pedro Amodeo">
@@ -85,6 +85,13 @@
       <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <div class="nav-drawer-actions">
+      <a href="/resume.pdf" download="Pedro Amodeo - Resume.pdf" class="btn btn-primary">Export Resume (PDF)</a>
+      <div class="nav-drawer-secondary">
+        <a href="https://www.linkedin.com/in/phamodeo/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+        <a href="mailto:pedro.amodeo@outlook.com" class="btn btn-secondary">Email</a>
+      </div>
+    </div>
   </nav>
 
   <main id="main">
@@ -93,10 +100,24 @@
     <section id="top" class="hero band--paper" aria-labelledby="hero-name">
       <div class="container">
         <div class="hero-main">
-          <div class="hero-text">
+          <div class="hero-head">
             <h1 id="hero-name" class="hero-name">Pedro Amodeo</h1>
             <p class="hero-tagline">Translating Tech into Growth</p>
             <p class="print-only hero-contact">pedro.amodeo@outlook.com · linkedin.com/in/phamodeo · phamodeo.com.br · São Paulo, Brazil</p>
+          </div>
+
+          <figure class="hero-figure">
+            <div class="hero-photo-frame">
+              <img class="hero-photo" src="img/pedro-amodeo.webp" width="640" height="800"
+                   alt="Pedro Amodeo, smiling, in front of a dark gray background" fetchpriority="high">
+            </div>
+            <figcaption class="hero-photo-caption">
+              <strong>Client Success Technical Manager</strong>
+              <span>Fever · São Paulo, Brazil</span>
+            </figcaption>
+          </figure>
+
+          <div class="hero-body">
             <p class="hero-bio">
               Most problems in enterprise accounts aren't purely technical or purely commercial.
               They live somewhere in between. I work in that space at Fever across sports and
@@ -110,17 +131,6 @@
               <a href="/resume.pdf" download="Pedro Amodeo - Resume.pdf" class="text-link">Export as PDF</a>
             </div>
           </div>
-
-          <figure class="hero-figure">
-            <div class="hero-photo-frame">
-              <img class="hero-photo" src="img/pedro-amodeo.webp" width="640" height="800"
-                   alt="Pedro Amodeo, smiling, in front of a dark gray background" fetchpriority="high">
-            </div>
-            <figcaption class="hero-photo-caption">
-              <strong>Client Success Technical Manager</strong>
-              <span>Fever · São Paulo, Brazil</span>
-            </figcaption>
-          </figure>
         </div>
       </div>
     </section>
@@ -243,44 +253,61 @@
             </div>
           </li>
 
-          <li class="employer" data-reveal>
+          <li class="employer employer--mobile-collapsible" data-reveal>
             <div class="employer-head employer-head--sticky">
               <h3 class="employer-name">VTEX</h3>
               <p class="employer-meta">Global composable commerce platform · São Paulo</p>
               <p class="employer-period">Jul 2025 to Dec 2026</p>
             </div>
-            <div class="employer-body">
-              <p class="employer-note">Selected for the Digital Commerce Specialist Program, VTEX's technical commercial rotational program.</p>
+            <h3 class="employer-heading employer-mobile-heading">
+              <button type="button" class="employer-toggle employer-mobile-toggle" aria-expanded="false" aria-controls="panel-vtex">
+                <span class="employer-toggle-left">
+                  <span class="employer-name">VTEX</span>
+                  <span class="employer-meta">Global composable commerce platform · São Paulo</span>
+                </span>
+                <span class="employer-toggle-summary">
+                  <span class="employer-toggle-role">Customer Success Manager &amp; Field Software Engineer</span>
+                  <span class="employer-toggle-period">Jul 2025 to Dec 2026</span>
+                </span>
+                <span class="employer-toggle-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="employer-mobile-panel" id="panel-vtex">
+              <div class="employer-mobile-panel-inner">
+                <div class="employer-body">
+                  <p class="employer-note">Selected for the Digital Commerce Specialist Program, VTEX's technical commercial rotational program.</p>
 
-              <div class="role">
-                <div class="role-head">
-                  <h4 class="role-title">Customer Success Manager</h4>
-                  <span class="role-period">Mar 2026 to Dec 2026</span>
-                </div>
-                <p class="role-desc">
-                  Through H1 2026, owned a portfolio of dozens of enterprise accounts,
-                  several taken over mid-cycle. Also served as technical counterpart for Tier 0 and Tier 1 accounts,
-                  later working across the whole team's accounts and bridging to Product.
-                </p>
-                <ul class="bullets">
-                  <li>Reverse-engineered the platform's seller-allocation logic for a footwear retailer. <strong>The rule I derived held across simulations with no counterexample</strong>, where the documented rule diverged in a meaningful share of decisions.</li>
-                  <li>Resolved an incident with engineering days before a Tier 1 client's Easter peak, <strong>securing full renewal</strong>.</li>
-                  <li>Owned C-level communication through a Tier 2 client's bot attack, <strong>fast-tracking it into a bot-protection beta</strong>.</li>
-                  <li>Retained a large pharmacy retailer that had formally signaled migration and already involved internal IT, <strong>securing full renewal</strong>.</li>
-                </ul>
-              </div>
+                  <div class="role">
+                    <div class="role-head">
+                      <h4 class="role-title">Customer Success Manager</h4>
+                      <span class="role-period">Mar 2026 to Dec 2026</span>
+                    </div>
+                    <p class="role-desc">
+                      Through H1 2026, owned a portfolio of dozens of enterprise accounts,
+                      several taken over mid-cycle. Also served as technical counterpart for Tier 0 and Tier 1 accounts,
+                      later working across the whole team's accounts and bridging to Product.
+                    </p>
+                    <ul class="bullets">
+                      <li>Reverse-engineered the platform's seller-allocation logic for a footwear retailer. <strong>The rule I derived held across simulations with no counterexample</strong>, where the documented rule diverged in a meaningful share of decisions.</li>
+                      <li>Resolved an incident with engineering days before a Tier 1 client's Easter peak, <strong>securing full renewal</strong>.</li>
+                      <li>Owned C-level communication through a Tier 2 client's bot attack, <strong>fast-tracking it into a bot-protection beta</strong>.</li>
+                      <li>Retained a large pharmacy retailer that had formally signaled migration and already involved internal IT, <strong>securing full renewal</strong>.</li>
+                    </ul>
+                  </div>
 
-              <div class="role">
-                <div class="role-head">
-                  <h4 class="role-title">Field Software Engineer</h4>
-                  <span class="role-period">Jul 2025 to Feb 2026</span>
+                  <div class="role">
+                    <div class="role-head">
+                      <h4 class="role-title">Field Software Engineer</h4>
+                      <span class="role-period">Jul 2025 to Feb 2026</span>
+                    </div>
+                    <p class="role-desc">Technical escalation owner for enterprise accounts across Catalog, Pricing, Checkout, and OMS.</p>
+                    <ul class="bullets">
+                      <li>Migrated storefronts of a supermarket client to composable architecture <strong>in under two months with zero downtime</strong>, and structured the roadmap for the remaining storefronts.</li>
+                      <li>Monitored marketplace integrations (Amazon, Mercado Livre, TikTok, Shopee) for Tier 1 partners, resolving catalog and order sync failures via OpenSearch and Grafana.</li>
+                      <li>Sustained <strong>a high CSAT</strong> across client-rated support tickets, with a single negative rating over the rotation.</li>
+                    </ul>
+                  </div>
                 </div>
-                <p class="role-desc">Technical escalation owner for enterprise accounts across Catalog, Pricing, Checkout, and OMS.</p>
-                <ul class="bullets">
-                  <li>Migrated storefronts of a supermarket client to composable architecture <strong>in under two months with zero downtime</strong>, and structured the roadmap for the remaining storefronts.</li>
-                  <li>Monitored marketplace integrations (Amazon, Mercado Livre, TikTok, Shopee) for Tier 1 partners, resolving catalog and order sync failures via OpenSearch and Grafana.</li>
-                  <li>Sustained <strong>a high CSAT</strong> across client-rated support tickets, with a single negative rating over the rotation.</li>
-                </ul>
               </div>
             </div>
           </li>
@@ -459,6 +486,38 @@
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
+
+  <!-- Mobile thumb-first navigation bar -->
+  <nav class="mobile-bar" aria-label="Quick mobile navigation">
+    <a href="#work" class="mobile-bar-item">
+      <svg class="mobile-bar-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <rect x="2.5" y="3" width="6.25" height="6.25" rx="1" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="11.25" y="3" width="6.25" height="6.25" rx="1" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="2.5" y="11.25" width="6.25" height="5.75" rx="1" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="11.25" y="11.25" width="6.25" height="5.75" rx="1" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <span>Work</span>
+    </a>
+    <a href="#experience" class="mobile-bar-item">
+      <svg class="mobile-bar-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M3 6.5h14M3 10.5h10M3 14.5h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span>Experience</span>
+    </a>
+    <a href="#contact" class="mobile-bar-item">
+      <svg class="mobile-bar-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <rect x="2.5" y="4.25" width="15" height="11.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M3.5 5.5 10 10.75 16.5 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Contact</span>
+    </a>
+    <a href="/resume.pdf" download="Pedro Amodeo - Resume.pdf" class="mobile-bar-item mobile-bar-item--accent">
+      <svg class="mobile-bar-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M10 3.25v8.75m0 0-3-3m3 3 3-3M3.75 14.75v1a1 1 0 0 0 1 1h10.5a1 1 0 0 0 1-1v-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>PDF</span>
+    </a>
+  </nav>
 
   <script src="site.js" defer></script>
 </body>

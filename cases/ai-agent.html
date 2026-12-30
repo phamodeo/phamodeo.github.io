@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Finding why carts failed, with an AI agent | Pedro Amodeo</title>
   <meta name="description" content="Case study: an AI agent built with Claude Code found why carts were failing in hours instead of about two days, and it was not stock.">
   <meta name="author" content="Pedro Amodeo">
@@ -58,12 +58,19 @@
   <nav class="nav-drawer" id="nav-drawer" aria-label="Mobile">
     <button type="button" class="nav-drawer-close" aria-label="Close menu">✕</button>
     <ul class="nav-drawer-links">
-      <li><a href="/#work">Work</a></li>
+      <li><a href="/#work" aria-current="true">Work</a></li>
       <li><a href="/#experience">Experience</a></li>
       <li><a href="/#skills">Skills</a></li>
       <li><a href="/#education">Education</a></li>
       <li><a href="/#contact">Contact</a></li>
     </ul>
+    <div class="nav-drawer-actions">
+      <a href="/resume.pdf" download="Pedro Amodeo - Resume.pdf" class="btn btn-primary">Export Resume (PDF)</a>
+      <div class="nav-drawer-secondary">
+        <a href="https://www.linkedin.com/in/phamodeo/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+        <a href="mailto:pedro.amodeo@outlook.com" class="btn btn-secondary">Email</a>
+      </div>
+    </div>
   </nav>
 
   <main id="main">
@@ -162,7 +169,7 @@
           </header>
 
           <div class="agent-lab" data-agent-lab>
-            <div>
+            <div class="agent-lab-controls">
               <div class="agent-steps" role="group" aria-label="Agent execution steps">
                 <button type="button" class="agent-step-btn" aria-pressed="true"
                         data-code-target="channels"
@@ -368,6 +375,50 @@ Report only causes above a set volume.</span></code></pre>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
+
+  <!-- Mobile chapters bottom sheet + thumb-first bar -->
+  <div class="chapter-sheet-overlay" aria-hidden="true"></div>
+  <nav class="chapter-sheet" id="chapter-sheet" aria-label="Case chapters" aria-hidden="true">
+    <div class="chapter-sheet-head">
+      <span class="chapter-sheet-label">Chapters</span>
+      <button type="button" class="chapter-sheet-close" aria-label="Close chapters">✕</button>
+    </div>
+    <ol class="chapter-sheet-links">
+      <li><a href="#s-situation" aria-current="true">The situation</a></li>
+      <li><a href="#s-problem">The problem</a></li>
+      <li><a href="#s-flow">How the agent ran</a></li>
+      <li><a href="#s-did">What I did</a></li>
+      <li><a href="#s-changed">What changed</a></li>
+    </ol>
+  </nav>
+
+  <nav class="mobile-bar mobile-bar--case" aria-label="Case mobile navigation">
+    <a href="/#work" class="mobile-bar-item">
+      <svg class="mobile-bar-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M12.5 4.75 7.25 10l5.25 5.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Work</span>
+    </a>
+    <button type="button" class="mobile-bar-item mobile-bar-item--wide" data-chapter-sheet-toggle aria-expanded="false" aria-controls="chapter-sheet">
+      <svg class="mobile-bar-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M3.5 6h13M3.5 10h9.5M3.5 14h13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span data-chapter-active-label>Chapters</span>
+    </button>
+    <a href="/cases/support-tickets.html" class="mobile-bar-item">
+      <svg class="mobile-bar-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M7.5 4.75 12.75 10 7.5 15.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Next case</span>
+    </a>
+    <a href="#cs-contact-title" class="mobile-bar-item mobile-bar-item--accent">
+      <svg class="mobile-bar-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <rect x="2.5" y="4.25" width="15" height="11.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M3.5 5.5 10 10.75 16.5 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Contact</span>
+    </a>
+  </nav>
 
   <script src="/site.js" defer></script>
 </body>
