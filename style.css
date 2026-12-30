@@ -1327,7 +1327,17 @@ p { text-wrap: pretty; }
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 0.5rem;
+  gap: 0.45rem;
+}
+
+.contact-signature {
+  display: block;
+  width: 212px;
+  height: auto;
+  margin-bottom: 0.85rem;
+  opacity: 0.88;
+  pointer-events: none;
+  user-select: none;
 }
 
 .contact-location {
@@ -2950,6 +2960,37 @@ p { text-wrap: pretty; }
     min-height: 46px;
   }
 
+  .contact-meta {
+    width: 100%;
+    padding-top: 1.35rem;
+    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    align-items: center;
+    gap: 0.1rem 1rem;
+  }
+
+  .contact-meta .text-link {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+  }
+
+  .contact-location {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .contact-signature {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 158px;
+    max-width: 44vw;
+    margin-bottom: 0;
+    justify-self: end;
+  }
+
   /* Case studies mobile density & interactive labs */
   .cs-hero {
     padding: 1.5rem 0 1.75rem;
@@ -3225,6 +3266,25 @@ p { text-wrap: pretty; }
   .agent-io,
   .hero-actions {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-meta {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-signature {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+    margin-bottom: 0.5rem;
+  }
+
+  .contact-meta .text-link {
+    grid-row: 2;
+  }
+
+  .contact-location {
+    grid-row: 3;
   }
 }
 
