@@ -7,25 +7,25 @@
   <meta name="description" content="Case study: an AI agent built with Claude Code found why carts were failing in hours instead of about two days, and it was not stock.">
   <meta name="author" content="Pedro Amodeo">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#2C313B">
+  <meta name="theme-color" content="#F6F3EC">
   <link rel="canonical" href="https://phamodeo.com.br/cases/ai-agent.html">
 
   <meta property="og:title" content="Finding why carts failed, with an AI agent">
   <meta property="og:description" content="Case study by Pedro Amodeo: an AI agent turned a multi-day investigation into a matter of hours.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://phamodeo.com.br/cases/ai-agent.html">
-  <meta property="og:image" content="https://phamodeo.com.br/og-image.png?v=3">
+  <meta property="og:image" content="https://phamodeo.com.br/og-image.png?v=4">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://phamodeo.com.br/og-image.png?v=3">
+  <meta name="twitter:image" content="https://phamodeo.com.br/og-image.png?v=4">
 
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Geist+Mono:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body class="case-page">
@@ -34,9 +34,8 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="/" class="brand" aria-label="Pedro Amodeo, home">
-        <span class="brand-name">Pedro Amodeo<span class="brand-dot" aria-hidden="true">.</span></span>
-      </a>
+      <a href="/" class="brand" aria-label="Pedro Amodeo, home">Pedro Amodeo</a>
+      <span class="header-case-title" aria-hidden="true">Finding why carts failed, with an AI agent</span>
 
       <nav class="site-nav" aria-label="Main">
         <ul>
@@ -44,7 +43,7 @@
           <li><a href="/#experience">Experience</a></li>
           <li><a href="/#skills">Skills</a></li>
           <li><a href="/#education">Education</a></li>
-          <li><a href="/#contact" class="nav-cta">Contact</a></li>
+          <li><a href="/#contact">Contact</a></li>
         </ul>
       </nav>
 
@@ -52,6 +51,7 @@
         <span></span><span></span><span></span>
       </button>
     </div>
+    <div class="read-progress" aria-hidden="true"></div>
   </header>
 
   <div class="nav-overlay" aria-hidden="true"></div>
@@ -69,176 +69,295 @@
   <main id="main">
     <article class="case-study">
 
-      <header class="cs-hero" id="top">
-        <div class="container cs-narrow">
-          <a href="/#work" class="cs-back">← Selected work</a>
-          <p class="eyebrow">Case study · AI · Incident diagnosis</p>
-          <h1 class="cs-title">Finding why carts failed, with an AI agent</h1>
-          <p class="cs-summary">
-            A client had millions of reais in GMV at risk from carts failing at checkout, and everyone assumed it
-            was stock. I built an agent with Claude Code that found the cause in hours instead of about two days,
-            and it was not stock.
-          </p>
-          <dl class="cs-meta">
-            <div><dt>Role</dt><dd>Customer Success Manager</dd></div>
-            <div><dt>When</dt><dd>April 2026</dd></div>
-            <div><dt>Tools</dt><dd>Claude Code, live logistics APIs</dd></div>
-            <div><dt>Shared at</dt><dd>Claude Meetup Rio #5, June 2026</dd></div>
-          </dl>
+      <!-- WIDE EDITORIAL HERO -->
+      <header class="cs-hero band--paper" id="top">
+        <div class="container">
+          <div class="cs-topbar">
+            <a href="/#work" class="cs-back">← Selected work</a>
+            <span class="cs-topbar-meta">Case study · AI · Incident diagnosis</span>
+          </div>
+
+          <div class="cs-hero-grid">
+            <div>
+              <h1 class="cs-title">Finding why carts failed, with an AI agent</h1>
+              <p class="cs-summary">
+                A client had millions of reais in GMV at risk from carts failing at checkout, and everyone assumed it
+                was stock. I built an agent with Claude Code that found the cause in hours instead of about two days,
+                and it was not stock.
+              </p>
+            </div>
+            <dl class="cs-meta">
+              <div><dt>Role</dt><dd>Customer Success Manager</dd></div>
+              <div><dt>When</dt><dd>April 2026</dd></div>
+              <div><dt>Tools</dt><dd>Claude Code, live logistics APIs</dd></div>
+              <div><dt>Shared at</dt><dd>Claude Meetup Rio #5, June 2026</dd></div>
+            </dl>
+          </div>
         </div>
       </header>
 
-      <figure class="cs-figure container cs-narrow">
-        <img src="/img/claude-meetup-rio.webp" width="1000" height="750"
-             alt="Pedro Amodeo on stage with a microphone, presenting this case at Claude Meetup Rio #5">
-        <figcaption>Presenting this case at Claude Meetup Rio #5, June 2026.</figcaption>
+      <!-- ASYMMETRIC EDITORIAL PHOTO SPREAD (native 4:3 framing for crisp Retina rendering) -->
+      <figure class="cs-cover-wrap band--paper">
+        <div class="container">
+          <div class="cs-cover-split">
+            <div class="cs-cover-split-media">
+              <img src="/img/claude-meetup-rio.webp" width="1000" height="750" fetchpriority="high"
+                   alt="Pedro Amodeo on stage with a microphone, presenting this case at Claude Meetup Rio #5">
+            </div>
+            <figcaption class="cs-cover-split-aside">
+              <p class="cs-cover-split-kicker">Claude Meetup Rio #5 · June 2026</p>
+              <p class="cs-cover-split-quote">What would have taken about two days of manual checks took hours, and the cause turned out not to be stock.</p>
+              <p class="cs-cover-split-foot">Presenting this case on stage · Root cause: logistics configuration, not stock.</p>
+            </figcaption>
+          </div>
+        </div>
       </figure>
 
-      <div class="container cs-narrow cs-body">
-
-        <section aria-labelledby="s-situation">
-          <h2 id="s-situation">The situation</h2>
-          <p>
-            During VTEX Day, I noticed that cart simulations for a consumer brand were failing and flagged it to
-            the client on the spot. Their cart-unavailability rate was high: shoppers were reaching checkout and
-            finding items they could not buy, at a volume large enough to put millions of reais in GMV at risk in
-            a single quarter.
-          </p>
-        </section>
-
-        <section aria-labelledby="s-problem">
-          <h2 id="s-problem">The problem</h2>
-          <p>
-            The first hypothesis, theirs and mine, was stock. The data to check it existed but was
-            unstructured: an export of tens of thousands of failed items and a partial report with a few causes.
-            Testing each case by hand against the live logistics setup would have taken about two days, and
-            the answer depended on details of this account that no generic analysis would know.
-          </p>
-        </section>
-
-        <section aria-labelledby="s-did">
-          <h2 id="s-did">What I did</h2>
-          <ol class="cs-steps">
-            <li>
-              <h3>Wrote down what the agent couldn't know</h3>
-              <p>
-                An agent doesn't know the client by default. Before asking it anything, I wrote the account's
-                context into a file it loads every time: which sales channels count, how the logistics chain is
-                built, and the rules the analysis has to follow.
-              </p>
-              <figure class="cs-code" aria-label="Excerpt of the account context file, anonymized">
-                <figcaption>client-context.md · excerpt, anonymized</figcaption>
-<pre><code><span class="c-h">## Sales channels</span>
-Main store        include
-External channel  empty, exclude
-
-<span class="c-h">## Logistics</span>
-Multi-warehouse. Store = warehouse.
-warehouse → dock → policy → freight
-<span class="c-w">One broken link: product disappears.</span>
-
-<span class="c-h">## Analysis rules</span>
-Risk = failed carts × median ticket
-<span class="c-w">Never list price: it inflates risk.</span>
-Report only causes above a set volume.</code></pre>
-              </figure>
-            </li>
-            <li>
-              <h3>Let the agent do the cross-checking</h3>
-              <p>
-                With the context loaded, the agent queried the platform's logistics APIs in real time,
-                cross-referenced every failed item in the export with the API diagnosis, and ranked the root
-                causes by volume.
-              </p>
-            </li>
-            <li>
-              <h3>Made the judgment calls myself, then wrote them down</h3>
-              <p>
-                Excluding the channel that is empty by design, measuring risk by the median ticket instead of list
-                price, and setting the bar for a real cause were my decisions; the context file makes the agent
-                apply them every time. Without them the same agent would have produced a fast, confident, wrong
-                answer.
-              </p>
-            </li>
-            <li>
-              <h3>Turned the answer into something the client could act on</h3>
-              <p>
-                The output was three artifacts: an audit with the API evidence for each cause, an interactive
-                dashboard, and a playbook with actions ordered by priority and owner. I presented the findings to
-                the client's CEO.
-              </p>
-            </li>
-          </ol>
-        </section>
-
-        <section aria-labelledby="s-flow">
-          <h2 id="s-flow">How the agent ran</h2>
-          <div class="cs-flow">
-            <div class="cs-flow-col">
-              <p class="cs-flow-label">In</p>
-              <ul>
-                <li>Export of failed items</li>
-                <li>Partial availability report</li>
-                <li>Account context file</li>
-              </ul>
-            </div>
-            <div class="cs-flow-col cs-flow-col--main">
-              <p class="cs-flow-label">Agent</p>
+      <!-- PART 1: SITUATION & PROBLEM WITH STICKY CHAPTER RAIL -->
+      <div class="cs-essay-band band--paper">
+        <div class="container">
+          <div class="cs-essay-grid">
+            <nav class="cs-rail" aria-label="On this page">
+              <p class="cs-rail-label">Chapters</p>
               <ol>
-                <li>Routes to the account's workspace</li>
-                <li>Loads the account context</li>
-                <li>Queries logistics APIs live</li>
-                <li>Cross-checks every item</li>
-                <li>Ranks root causes by volume</li>
+                <li><a href="#s-situation" aria-current="true">The situation</a></li>
+                <li><a href="#s-problem">The problem</a></li>
+                <li><a href="#s-flow">How the agent ran</a></li>
+                <li><a href="#s-did">What I did</a></li>
+                <li><a href="#s-changed">What changed</a></li>
               </ol>
-            </div>
-            <div class="cs-flow-col">
-              <p class="cs-flow-label">Out</p>
-              <ul>
-                <li>Audit with evidence</li>
-                <li>Interactive dashboard</li>
-                <li>Playbook by priority and owner</li>
-              </ul>
+            </nav>
+
+            <div class="cs-prose">
+              <section id="s-situation" data-chapter aria-labelledby="h-situation">
+                <h2 id="h-situation">The situation</h2>
+                <p>
+                  During VTEX Day, I noticed that cart simulations for a consumer brand were failing and flagged it to
+                  the client on the spot. Their cart-unavailability rate was high: shoppers were reaching checkout and
+                  finding items they could not buy, at a volume large enough to put millions of reais in GMV at risk in
+                  a single quarter.
+                </p>
+              </section>
+
+              <section id="s-problem" data-chapter aria-labelledby="h-problem">
+                <h2 id="h-problem">The problem</h2>
+                <p>
+                  The first hypothesis, theirs and mine, was stock. The data to check it existed but was
+                  unstructured: an export of tens of thousands of failed items and a partial report with a few causes.
+                  Testing each case by hand against the live logistics setup would have taken about two days, and
+                  the answer depended on details of this account that no generic analysis would know.
+                </p>
+              </section>
             </div>
           </div>
-        </section>
-
-        <section aria-labelledby="s-changed">
-          <h2 id="s-changed">What changed</h2>
-          <ul class="cs-outcomes">
-            <li><strong>Right cause, not the assumed one</strong><span>Most failures came from logistics configuration, not stock, so the client stopped working on the wrong fix.</span></li>
-            <li><strong>Fixed the same day</strong><span>The configuration was corrected the same day and held through a month of follow-up.</span></li>
-            <li><strong>Hours, not days</strong><span>The analysis took hours instead of about two days of manual checks, and the dashboard stayed in use as the client's availability monitor.</span></li>
-          </ul>
-        </section>
-
-
+        </div>
       </div>
 
-      <section class="container cs-narrow cs-contact-wrap" aria-labelledby="cs-contact-title">
-        <div class="cs-contact">
-        <h2 id="cs-contact-title">Working on a problem like this?</h2>
-        <p>I'm always up for a conversation about commerce, data or AI in customer work.</p>
-        <div class="cs-contact-links">
-          <a href="mailto:pedro.amodeo@outlook.com" class="btn btn-primary">pedro.amodeo@outlook.com</a>
-          <a href="https://www.linkedin.com/in/phamodeo/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
-        </div>
+      <!-- DARK INK INTERACTIVE SPREAD: AGENT ARCHITECTURE + LIVE CONTEXT INSPECTOR -->
+      <section id="s-flow" data-chapter class="cs-spread band--ink" aria-labelledby="h-flow">
+        <div class="container">
+          <header class="cs-spread-head">
+            <h2 id="h-flow">How the agent ran</h2>
+            <p class="cs-spread-hint">Select a step to inspect the governing rule in client-context.md</p>
+          </header>
+
+          <div class="agent-lab" data-agent-lab>
+            <div>
+              <div class="agent-steps" role="group" aria-label="Agent execution steps">
+                <button type="button" class="agent-step-btn" aria-pressed="true"
+                        data-code-target="channels"
+                        data-detail-label="Step 01 · Scope & routing"
+                        data-detail-text="Routes into this account's workspace and filters out the external channel that is empty by design so noise never pollutes the diagnosis.">
+                  <span class="agent-step-num">01</span>
+                  <span class="agent-step-title">Routes to the account's workspace</span>
+                  <span class="agent-step-tag">Channels</span>
+                </button>
+                <button type="button" class="agent-step-btn" aria-pressed="false"
+                        data-code-target="channels"
+                        data-detail-label="Step 02 · Account context"
+                        data-detail-text="Loads client-context.md before running a single check, locking in which sales channels count and how this account models inventory.">
+                  <span class="agent-step-num">02</span>
+                  <span class="agent-step-title">Loads the account context</span>
+                  <span class="agent-step-tag">Rules</span>
+                </button>
+                <button type="button" class="agent-step-btn" aria-pressed="false"
+                        data-code-target="logistics"
+                        data-detail-label="Step 03 · Live chain check"
+                        data-detail-text="Queries the platform's live logistics APIs along the full warehouse, dock, policy, and freight chain, where a single broken link makes an in-stock item vanish.">
+                  <span class="agent-step-num">03</span>
+                  <span class="agent-step-title">Queries logistics APIs live</span>
+                  <span class="agent-step-tag">Logistics</span>
+                </button>
+                <button type="button" class="agent-step-btn" aria-pressed="false"
+                        data-code-target="logistics"
+                        data-detail-label="Step 04 · Item-level cross-check"
+                        data-detail-text="Cross-references tens of thousands of failed items from the export against the live API diagnosis, separating real stockouts from broken logistics links.">
+                  <span class="agent-step-num">04</span>
+                  <span class="agent-step-title">Cross-checks every item</span>
+                  <span class="agent-step-tag">Match</span>
+                </button>
+                <button type="button" class="agent-step-btn" aria-pressed="false"
+                        data-code-target="rules"
+                        data-detail-label="Step 05 · Prioritized ranking"
+                        data-detail-text="Ranks root causes by volume using the median ticket instead of list price, reporting only causes above the threshold so leadership focuses on real impact.">
+                  <span class="agent-step-num">05</span>
+                  <span class="agent-step-title">Ranks root causes by volume</span>
+                  <span class="agent-step-tag">Impact</span>
+                </button>
+              </div>
+
+              <div class="agent-detail" aria-live="polite">
+                <p class="agent-detail-label" data-agent-detail-label>Step 01 · Scope &amp; routing</p>
+                <p class="agent-detail-text" data-agent-detail-text>Routes into this account's workspace and filters out the external channel that is empty by design so noise never pollutes the diagnosis.</p>
+              </div>
+
+              <div class="agent-io">
+                <div>
+                  <h3>In</h3>
+                  <ul>
+                    <li>Export of failed items</li>
+                    <li>Partial availability report</li>
+                    <li>Account context file</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Out</h3>
+                  <ul>
+                    <li>Audit with API evidence</li>
+                    <li>Interactive dashboard</li>
+                    <li>Playbook by priority and owner</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <figure class="cs-code" aria-label="Excerpt of the account context file, anonymized">
+              <figcaption>
+                <span>client-context.md</span>
+                <span>excerpt, anonymized</span>
+              </figcaption>
+<pre><code><span class="code-block is-active" data-code-block="channels"><span class="c-h">## Sales channels</span>
+Main store        include
+External channel  empty, exclude</span><span class="code-block is-dim" data-code-block="logistics"><span class="c-h">## Logistics</span>
+Multi-warehouse. Store = warehouse.
+warehouse → dock → policy → freight
+<span class="c-w">One broken link: product disappears.</span></span><span class="code-block is-dim" data-code-block="rules"><span class="c-h">## Analysis rules</span>
+Risk = failed carts × median ticket
+<span class="c-w">Never list price: it inflates risk.</span>
+Report only causes above a set volume.</span></code></pre>
+            </figure>
+          </div>
         </div>
       </section>
 
-      <nav class="cs-more container cs-narrow" aria-label="More cases">
-        <a href="/#work" class="cs-more-back">← All selected work</a>
-        <div class="cs-more-grid">
-          <a href="/cases/support-tickets.html" class="cs-more-card">
-            <span class="cs-more-label">Product · Data</span>
-            <span class="cs-more-title">From support tickets to a product map →</span>
-          </a>
-          <a href="/cases/waitlist-launch.html" class="cs-more-card">
-            <span class="cs-more-label">Launch · Fashion retail</span>
-            <span class="cs-more-title">A global retailer's first digital waitlist launch →</span>
-          </a>
+      <!-- PART 2: WHAT I DID -->
+      <div class="cs-essay-band band--paper">
+        <div class="container">
+          <div class="cs-essay-grid">
+            <div class="cs-rail" aria-hidden="true">
+              <p class="cs-rail-label">Execution</p>
+              <p class="employer-meta">Four decisions that turned an unstructured export into a same-day fix.</p>
+            </div>
+
+            <div class="cs-prose">
+              <section id="s-did" data-chapter aria-labelledby="h-did">
+                <h2 id="h-did">What I did</h2>
+                <ol class="cs-steps">
+                  <li>
+                    <h3>Wrote down what the agent couldn't know</h3>
+                    <p>
+                      An agent doesn't know the client by default. Before asking it anything, I wrote the account's
+                      context into a file it loads every time: which sales channels count, how the logistics chain is
+                      built, and the rules the analysis has to follow.
+                    </p>
+                  </li>
+                  <li>
+                    <h3>Let the agent do the cross-checking</h3>
+                    <p>
+                      With the context loaded, the agent queried the platform's logistics APIs in real time,
+                      cross-referenced every failed item in the export with the API diagnosis, and ranked the root
+                      causes by volume.
+                    </p>
+                  </li>
+                  <li>
+                    <h3>Made the judgment calls myself, then wrote them down</h3>
+                    <p>
+                      Excluding the channel that is empty by design, measuring risk by the median ticket instead of list
+                      price, and setting the bar for a real cause were my decisions; the context file makes the agent
+                      apply them every time. Without them the same agent would have produced a fast, confident, wrong
+                      answer.
+                    </p>
+                  </li>
+                  <li>
+                    <h3>Turned the answer into something the client could act on</h3>
+                    <p>
+                      The output was three artifacts: an audit with the API evidence for each cause, an interactive
+                      dashboard, and a playbook with actions ordered by priority and owner. I presented the findings to
+                      the client's CEO.
+                    </p>
+                  </li>
+                </ol>
+              </section>
+            </div>
+          </div>
         </div>
-      </nav>
+      </div>
+
+      <!-- WARM TONAL OUTCOMES BAND -->
+      <section id="s-changed" data-chapter class="cs-outcomes-band band--tonal" aria-labelledby="h-changed">
+        <div class="container">
+          <header class="cs-outcomes-head">
+            <h2 id="h-changed" class="section-heading">What changed</h2>
+          </header>
+          <ul class="cs-outcomes-grid">
+            <li class="cs-outcome-item">
+              <strong>Right cause, not the assumed one</strong>
+              <span>Most failures came from logistics configuration, not stock, so the client stopped working on the wrong fix.</span>
+            </li>
+            <li class="cs-outcome-item">
+              <strong>Fixed the same day</strong>
+              <span>The configuration was corrected the same day and held through a month of follow-up.</span>
+            </li>
+            <li class="cs-outcome-item">
+              <strong>Hours, not days</strong>
+              <span>The analysis took hours instead of about two days of manual checks, and the dashboard stayed in use as the client's availability monitor.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CLOSING CONTACT & MORE CASES -->
+      <div class="cs-closing band--paper">
+        <div class="container">
+          <section class="cs-contact-wrap" aria-labelledby="cs-contact-title">
+            <div class="cs-contact">
+              <div class="cs-contact-copy">
+                <h2 id="cs-contact-title">Working on a problem like this?</h2>
+                <p>I'm always up for a conversation about commerce, data or AI in customer work.</p>
+              </div>
+              <div class="cs-contact-links">
+                <a href="mailto:pedro.amodeo@outlook.com" class="btn btn-primary">pedro.amodeo@outlook.com</a>
+                <button type="button" class="copy-email-btn" data-email="pedro.amodeo@outlook.com" aria-live="polite">Copy email</button>
+                <a href="https://www.linkedin.com/in/phamodeo/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+              </div>
+            </div>
+          </section>
+
+          <nav class="cs-more" aria-label="More cases">
+            <a href="/#work" class="cs-more-back">← All selected work</a>
+            <div class="cs-more-grid">
+              <a href="/cases/support-tickets.html" class="cs-more-card">
+                <span class="cs-more-label">Product · Data</span>
+                <span class="cs-more-title">From support tickets to a product <span class="nowrap">map&nbsp;→</span></span>
+              </a>
+              <a href="/cases/waitlist-launch.html" class="cs-more-card">
+                <span class="cs-more-label">Launch · Fashion retail</span>
+                <span class="cs-more-title">A global retailer's first digital waitlist <span class="nowrap">launch&nbsp;→</span></span>
+              </a>
+            </div>
+          </nav>
+        </div>
+      </div>
 
     </article>
   </main>

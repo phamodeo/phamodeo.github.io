@@ -7,7 +7,7 @@
   <meta name="description" content="Customer Success Technical Manager at VTEX, where technical relationships turn into business growth.">
   <meta name="author" content="Pedro Amodeo">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#2C313B">
+  <meta name="theme-color" content="#F6F3EC">
   <link rel="canonical" href="https://phamodeo.com.br/">
 
   <!-- Open Graph (LinkedIn, WhatsApp, Slack previews) -->
@@ -15,7 +15,7 @@
   <meta property="og:description" content="Customer Success Technical Manager at VTEX, where technical relationships turn into business growth.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://phamodeo.com.br/">
-  <meta property="og:image" content="https://phamodeo.com.br/og-image.png?v=3">
+  <meta property="og:image" content="https://phamodeo.com.br/og-image.png?v=4">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Pedro Amodeo, Customer Success Technical Manager at VTEX. Translating Tech into Growth.">
@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pedro Amodeo | Translating Tech into Growth">
   <meta name="twitter:description" content="Customer Success Technical Manager at VTEX, where technical relationships turn into business growth.">
-  <meta name="twitter:image" content="https://phamodeo.com.br/og-image.png?v=3">
+  <meta name="twitter:image" content="https://phamodeo.com.br/og-image.png?v=4">
 
   <script type="application/ld+json">
   {
@@ -41,12 +41,12 @@
   }
   </script>
 
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Geist+Mono:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -55,9 +55,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Pedro Amodeo, back to top">
-        <span class="brand-name">Pedro Amodeo<span class="brand-dot" aria-hidden="true">.</span></span>
-      </a>
+      <a href="#top" class="brand" aria-label="Pedro Amodeo, back to top">Pedro Amodeo</a>
 
       <nav class="site-nav" aria-label="Main">
         <ul>
@@ -65,7 +63,7 @@
           <li><a href="#experience">Experience</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#education">Education</a></li>
-          <li><a href="#contact" class="nav-cta">Contact</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
@@ -73,6 +71,7 @@
         <span></span><span></span><span></span>
       </button>
     </div>
+    <div class="read-progress" aria-hidden="true"></div>
   </header>
 
   <!-- Mobile drawer -->
@@ -90,12 +89,11 @@
 
   <main id="main">
 
-    <!-- HERO -->
-    <section id="top" class="hero" aria-labelledby="hero-name">
+    <!-- BAND 1: HERO (Warm Paper) -->
+    <section id="top" class="hero band--paper" aria-labelledby="hero-name">
       <div class="container">
         <div class="hero-main">
           <div class="hero-text">
-            <p class="eyebrow">Customer Success Technical Manager · São Paulo, Brazil</p>
             <h1 id="hero-name" class="hero-name">Pedro Amodeo</h1>
             <p class="hero-tagline">Translating Tech into Growth</p>
             <p class="print-only hero-contact">pedro.amodeo@outlook.com · linkedin.com/in/phamodeo · phamodeo.com.br · São Paulo, Brazil</p>
@@ -104,101 +102,122 @@
               They live somewhere in between. I work in that space at VTEX: platform diagnosis,
               engineering escalation, and the C-level conversation, on the same account.
             </p>
-            <div class="hero-ctas">
-              <a href="#work" class="btn btn-primary">Selected work</a>
-              <a href="https://www.linkedin.com/in/phamodeo/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
-              <a href="/resume.pdf" download="Pedro Amodeo - Resume.pdf" class="btn btn-ghost">Export as PDF</a>
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-primary">Selected work <span class="arrow-cue arrow-down" aria-hidden="true">↓</span></a>
+              <a href="https://www.linkedin.com/in/phamodeo/" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn <span class="arrow-cue" aria-hidden="true">↗</span></a>
+              <a href="/resume.pdf" download="Pedro Amodeo - Resume.pdf" class="text-link">Export as PDF</a>
             </div>
           </div>
-          <img class="hero-photo" src="img/pedro-amodeo.webp" width="640" height="800"
-               alt="Pedro Amodeo, smiling, in front of a dark gray background" fetchpriority="high">
-        </div>
 
-        <ul class="glance" aria-label="How I work">
-          <li>
-            <span class="glance-value">I hold both conversations</span>
-            <span class="glance-label">The engineer and the C-level, on the same account, often in the same week.</span>
-            <span class="glance-example">During a client's bot attack, I worked the fix with engineering while owning the communication with their leadership.</span>
-          </li>
-          <li>
-            <span class="glance-value">I dig until the answer is real</span>
-            <span class="glance-label">A documented answer that doesn't match what the client sees isn't an answer yet.</span>
-            <span class="glance-example">When a seller-allocation rule didn't explain a retailer's orders, I rebuilt the actual rule from their own decisions and took it to Product.</span>
-          </li>
-          <li>
-            <span class="glance-value">I'm building with AI</span>
-            <span class="glance-label">Where I'm going: AI doing the heavy diagnosis, so people spend their time on the decisions.</span>
-            <span class="glance-example">My Claude Code agent did in hours what would have taken about two days of manual checks. <a class="glance-link" href="cases/ai-agent.html">Read the case →</a></span>
-          </li>
-        </ul>
+          <figure class="hero-figure">
+            <div class="hero-photo-frame">
+              <img class="hero-photo" src="img/pedro-amodeo.webp" width="640" height="800"
+                   alt="Pedro Amodeo, smiling, in front of a dark gray background" fetchpriority="high">
+            </div>
+            <figcaption class="hero-photo-caption">
+              <strong>Customer Success Technical Manager</strong>
+              <span>VTEX · São Paulo, Brazil</span>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <!-- SELECTED WORK -->
-    <section id="work" aria-labelledby="work-title">
+    <!-- BAND 2: HOW I WORK (Warm Tonal Spread, Sticky Anchor + Staggered Rhythm) -->
+    <section class="band band--tonal" aria-labelledby="how-title">
       <div class="container">
-        <header class="section-head">
-          <p class="section-index">01</p>
-          <h2 id="work-title">Selected work</h2>
+        <div class="how-spread">
+          <div class="how-anchor">
+            <h2 id="how-title" class="section-heading">How I work</h2>
+            <p class="how-anchor-note">Three habits that shape how I run enterprise accounts, diagnose platform failures, and work with engineering.</p>
+          </div>
+
+          <ol class="principles">
+            <li class="principle-item" data-reveal>
+              <h3 class="principle-title">I hold both conversations</h3>
+              <p class="principle-lead">The engineer and the C-level, on the same account, often in the same week.</p>
+              <p class="principle-example">During a client's bot attack, I worked the fix with engineering while owning the communication with their leadership.</p>
+            </li>
+            <li class="principle-item" data-reveal>
+              <h3 class="principle-title">I dig until the answer is real</h3>
+              <p class="principle-lead">A documented answer that doesn't match what the client sees isn't an answer yet.</p>
+              <p class="principle-example">When a seller-allocation rule didn't explain a retailer's orders, I rebuilt the actual rule from their own decisions and took it to Product.</p>
+            </li>
+            <li class="principle-item" data-reveal>
+              <h3 class="principle-title">I'm building with AI</h3>
+              <p class="principle-lead">Where I'm going: AI doing the heavy diagnosis, so people spend their time on the decisions.</p>
+              <p class="principle-example">My Claude Code agent did in hours what would have taken about two days of manual checks. <a class="inline-link" href="cases/ai-agent.html">Read the case →</a></p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 3: SELECTED WORK (Full-Bleed Dark Ink Editorial Break) -->
+    <section id="work" data-nav-section class="band band--ink" aria-labelledby="work-title">
+      <div class="container">
+        <header class="work-header">
+          <h2 id="work-title" class="section-heading">Selected work</h2>
           <p class="section-lede">Three problems, what I did about each, and what changed. Each one opens into a full case.</p>
         </header>
 
-        <div class="cases">
-          <article class="case case--featured case--linked">
+        <article class="case-featured case--linked" data-reveal>
+          <div class="case-media">
             <img class="case-photo" src="img/claude-meetup-rio.webp" width="1000" height="750" loading="lazy"
                  alt="Pedro Amodeo on stage with a microphone, presenting at Claude Meetup Rio #5">
-            <div class="case-body">
-            <p class="case-kicker">AI · Incident diagnosis · Claude Meetup Rio #5</p>
+          </div>
+          <div class="case-content">
+            <p class="case-meta">AI · Incident diagnosis · Claude Meetup Rio #5</p>
             <h3>An AI agent to find why carts were failing</h3>
-            <p>
+            <p class="case-summary">
               A cart-availability issue was putting millions of reais in GMV at risk, and no one could tell why
               carts were failing at checkout. I built an agent with Claude Code that cross-referenced a dataset
               of tens of thousands of rows with live logistics APIs to find the root cause.
             </p>
             <p class="case-outcome">What would have taken about two days of manual checks took hours, and the cause turned out not to be stock.</p>
-            <a class="case-link" href="cases/ai-agent.html">Read the case →</a>
-            </div>
-          </article>
+            <a class="case-link" href="cases/ai-agent.html">Read the case <span class="arrow-cue" aria-hidden="true">→</span></a>
+          </div>
+        </article>
 
-          <article class="case case--linked">
-            <p class="case-kicker">Product · Data</p>
+        <div class="cases-secondary" data-reveal>
+          <article class="case-item case--linked">
+            <p class="case-meta">Product · Data</p>
             <h3>From support tickets to a product map</h3>
-            <p>
+            <p class="case-summary">
               I turned thousands of support tickets from the largest accounts into a product-vertical map.
               A handful of verticals concentrated most of the volume, and top-tier accounts opened far more
               marketplace tickets than average.
             </p>
             <p class="case-outcome">Product got a ranked view of where top-tier accounts struggle and took it to Engineering to diagnose the top issues.</p>
-            <a class="case-link" href="cases/support-tickets.html">Read the case →</a>
+            <a class="case-link" href="cases/support-tickets.html">Read the case <span class="arrow-cue" aria-hidden="true">→</span></a>
           </article>
 
-          <article class="case case--linked">
-            <p class="case-kicker">Launch · Fashion retail</p>
+          <article class="case-item case--linked">
+            <p class="case-meta">Launch · Fashion retail</p>
             <h3>Owning a launch nobody owned</h3>
-            <p>
+            <p class="case-summary">
               No one on our side owned a global fashion retailer's first digital waitlist launch, so I did: looped
               in Product and Engineering and stayed on site with the client through the launch.
             </p>
             <p class="case-outcome">Sales ran several times above the normal peak on day one, with the launch-day issue fixed on the spot.</p>
-            <a class="case-link" href="cases/waitlist-launch.html">Read the case →</a>
+            <a class="case-link" href="cases/waitlist-launch.html">Read the case <span class="arrow-cue" aria-hidden="true">→</span></a>
           </article>
-
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE -->
-    <section id="experience" aria-labelledby="experience-title">
+    <!-- BAND 4: EXPERIENCE (Warm Paper, Sticky VTEX + Interactive Accordion for Earlier Roles) -->
+    <section id="experience" data-nav-section class="band band--paper" aria-labelledby="experience-title">
       <div class="container">
-        <header class="section-head">
-          <p class="section-index">02</p>
-          <h2 id="experience-title">Experience</h2>
+        <header class="exp-header">
+          <h2 id="experience-title" class="section-heading">Experience</h2>
+          <p class="exp-hint">Earlier roles expand inline</p>
         </header>
 
         <ol class="timeline">
 
-          <li class="employer">
-            <div class="employer-head">
+          <li class="employer" data-reveal>
+            <div class="employer-head employer-head--sticky">
               <h3 class="employer-name">VTEX</h3>
               <p class="employer-meta">Global composable commerce platform · São Paulo</p>
               <p class="employer-period">Jul 2025 to present</p>
@@ -217,11 +236,11 @@
                   Since October, working across the whole team's accounts and bridging to Product.
                 </p>
                 <ul class="bullets">
-                <li>Reverse-engineered the platform's seller-allocation logic for a footwear retailer. <strong>The rule I derived held across simulations with no counterexample</strong>, where the documented rule diverged in a meaningful share of decisions.</li>
-                <li>Resolved an incident with engineering days before a Tier 1 client's Easter peak, <strong>securing full renewal</strong>.</li>
-                <li>Owned C-level communication through a Tier 2 client's bot attack, <strong>fast-tracking it into a bot-protection beta</strong>.</li>
-                <li>Retained a large pharmacy retailer that had formally signaled migration and already involved internal IT, <strong>securing full renewal</strong>.</li>
-              </ul>
+                  <li>Reverse-engineered the platform's seller-allocation logic for a footwear retailer. <strong>The rule I derived held across simulations with no counterexample</strong>, where the documented rule diverged in a meaningful share of decisions.</li>
+                  <li>Resolved an incident with engineering days before a Tier 1 client's Easter peak, <strong>securing full renewal</strong>.</li>
+                  <li>Owned C-level communication through a Tier 2 client's bot attack, <strong>fast-tracking it into a bot-protection beta</strong>.</li>
+                  <li>Retained a large pharmacy retailer that had formally signaled migration and already involved internal IT, <strong>securing full renewal</strong>.</li>
+                </ul>
               </div>
 
               <div class="role">
@@ -239,63 +258,91 @@
             </div>
           </li>
 
-          <li class="employer">
-            <div class="employer-head">
-              <h3 class="employer-name">Voxus Mídia</h3>
-              <p class="employer-meta">Programmatic and retail media AdTech · São Paulo</p>
-              <p class="employer-period">Feb 2022 to Jun 2025</p>
-            </div>
-            <div class="employer-body">
+          <li class="employer-expand" data-reveal>
+            <h3 class="employer-heading">
+              <button type="button" class="employer-toggle" aria-expanded="false" aria-controls="panel-voxus">
+                <span class="employer-toggle-left">
+                  <span class="employer-name">Voxus Mídia</span>
+                  <span class="employer-meta">Programmatic and retail media AdTech · São Paulo</span>
+                </span>
+                <span class="employer-toggle-summary">
+                  <span class="employer-toggle-role">Operations Analyst, Revenue Operations &amp; Growth</span>
+                  <span class="employer-toggle-period">Feb 2022 to Jun 2025</span>
+                </span>
+                <span class="employer-toggle-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="employer-panel" id="panel-voxus" aria-hidden="true" inert>
+              <div class="employer-panel-inner">
+                <div class="employer-panel-grid">
+                  <div></div>
+                  <div class="employer-body">
+                    <div class="role">
+                      <div class="role-head">
+                        <h4 class="role-title">Operations Analyst, Revenue Operations &amp; Growth</h4>
+                        <span class="role-period">Sep 2024 to Jun 2025</span>
+                      </div>
+                      <ul class="bullets">
+                        <li>Identified an untapped mobile acquisition segment for a desktop-only product. Designed the segmentation strategy and A/B test hypotheses with engineering, <strong>adding GMV from a previously non-converting segment</strong>.</li>
+                        <li>Restructured business logic and pricing workflows for client onboarding, <strong>cutting deal closure time by about half</strong> and letting key accounts scale to full operational capacity.</li>
+                      </ul>
+                    </div>
 
-              <div class="role">
-                <div class="role-head">
-                  <h4 class="role-title">Operations Analyst, Revenue Operations &amp; Growth</h4>
-                  <span class="role-period">Sep 2024 to Jun 2025</span>
-                </div>
-                <ul class="bullets">
-                  <li>Identified an untapped mobile acquisition segment for a desktop-only product. Designed the segmentation strategy and A/B test hypotheses with engineering, <strong>adding GMV from a previously non-converting segment</strong>.</li>
-                  <li>Restructured business logic and pricing workflows for client onboarding, <strong>cutting deal closure time by about half</strong> and letting key accounts scale to full operational capacity.</li>
-                </ul>
-              </div>
+                    <div class="role">
+                      <div class="role-head">
+                        <h4 class="role-title">Junior Operations Analyst</h4>
+                        <span class="role-period">Feb 2023 to Sep 2024</span>
+                      </div>
+                      <ul class="bullets">
+                        <li>Redesigned performance reporting and built SQL dashboards for Programmatic and Retail Media campaigns, <strong>halving processing time</strong>.</li>
+                      </ul>
+                    </div>
 
-              <div class="role">
-                <div class="role-head">
-                  <h4 class="role-title">Junior Operations Analyst</h4>
-                  <span class="role-period">Feb 2023 to Sep 2024</span>
+                    <div class="role">
+                      <div class="role-head">
+                        <h4 class="role-title">Operations Assistant</h4>
+                        <span class="role-period">Feb 2022 to Feb 2023</span>
+                      </div>
+                      <ul class="bullets">
+                        <li>Standardized programmatic campaign workflows and built analytical reports for account and operations teams across dozens of active clients.</li>
+                      </ul>
+                    </div>
+                  </div>
                 </div>
-                <ul class="bullets">
-                  <li>Redesigned performance reporting and built SQL dashboards for Programmatic and Retail Media campaigns, <strong>halving processing time</strong>.</li>
-                </ul>
-              </div>
-
-              <div class="role">
-                <div class="role-head">
-                  <h4 class="role-title">Operations Assistant</h4>
-                  <span class="role-period">Feb 2022 to Feb 2023</span>
-                </div>
-                <ul class="bullets">
-                  <li>Standardized programmatic campaign workflows and built analytical reports for account and operations teams across dozens of active clients.</li>
-                </ul>
               </div>
             </div>
           </li>
 
-          <li class="employer">
-            <div class="employer-head">
-              <h3 class="employer-name">Pluxee (Sodexo)</h3>
-              <p class="employer-meta">Global employee benefits platform · Barueri</p>
-              <p class="employer-period">Jan 2021 to Feb 2022</p>
-            </div>
-            <div class="employer-body">
-
-              <div class="role">
-                <div class="role-head">
-                  <h4 class="role-title">Partner Operations Intern</h4>
-                  <span class="role-period">Jan 2021 to Feb 2022</span>
+          <li class="employer-expand" data-reveal>
+            <h3 class="employer-heading">
+              <button type="button" class="employer-toggle" aria-expanded="false" aria-controls="panel-pluxee">
+                <span class="employer-toggle-left">
+                  <span class="employer-name">Pluxee (Sodexo)</span>
+                  <span class="employer-meta">Global employee benefits platform · Barueri</span>
+                </span>
+                <span class="employer-toggle-summary">
+                  <span class="employer-toggle-role">Partner Operations Intern</span>
+                  <span class="employer-toggle-period">Jan 2021 to Feb 2022</span>
+                </span>
+                <span class="employer-toggle-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="employer-panel" id="panel-pluxee" aria-hidden="true" inert>
+              <div class="employer-panel-inner">
+                <div class="employer-panel-grid">
+                  <div></div>
+                  <div class="employer-body">
+                    <div class="role">
+                      <div class="role-head">
+                        <h4 class="role-title">Partner Operations Intern</h4>
+                        <span class="role-period">Jan 2021 to Feb 2022</span>
+                      </div>
+                      <ul class="bullets">
+                        <li>Managed technical integrations with payment and marketplace partners (Cielo, Rede, Stone, iFood, Magalu), troubleshooting issues affecting merchant transactions.</li>
+                      </ul>
+                    </div>
+                  </div>
                 </div>
-                <ul class="bullets">
-                  <li>Managed technical integrations with payment and marketplace partners (Cielo, Rede, Stone, iFood, Magalu), troubleshooting issues affecting merchant transactions.</li>
-                </ul>
               </div>
             </div>
           </li>
@@ -304,112 +351,76 @@
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills" aria-labelledby="skills-title">
+    <!-- BAND 5: EDITORIAL COLOPHON (Skills + Education Two-Zone Tonal Band) -->
+    <section class="band band--tonal" aria-label="Skills and Education">
       <div class="container">
-        <header class="section-head">
-          <p class="section-index">03</p>
-          <h2 id="skills-title">Skills</h2>
-        </header>
-
-        <div class="skills-grid">
-          <div class="card skill-group">
-            <h3>Customer success &amp; accounts</h3>
-            <ul class="tags">
-              <li>Account ownership</li>
-              <li>Renewal &amp; expansion</li>
-              <li>Churn mitigation</li>
-              <li>Executive stakeholders</li>
-              <li>QBRs</li>
-              <li>Account planning</li>
-              <li>Engineering escalation</li>
-              <li>Onboarding &amp; enablement</li>
-            </ul>
+        <div class="colophon-grid">
+          <div id="skills" data-nav-section class="colophon-zone" data-reveal>
+            <h2 class="section-heading">Skills</h2>
+            <div class="skills-index">
+              <div class="skill-row">
+                <h3>Customer success &amp; accounts</h3>
+                <p class="skill-items">Account ownership · Renewal &amp; expansion · Churn mitigation · Executive stakeholders · QBRs · Account planning · Engineering escalation · Onboarding &amp; enablement</p>
+              </div>
+              <div class="skill-row">
+                <h3>Commerce platform</h3>
+                <p class="skill-items">VTEX IO · FastStore · Composable &amp; headless · Intelligent Search · OMS &amp; logistics · Marketplace integrations · Solution design · REST APIs · GraphQL</p>
+              </div>
+              <div class="skill-row">
+                <h3>Diagnostics &amp; data</h3>
+                <p class="skill-items">OpenSearch · Grafana · SQL · Looker Studio · Google Analytics · Fraud prevention</p>
+              </div>
+              <div class="skill-row">
+                <h3>AI &amp; automation</h3>
+                <p class="skill-items">Claude Code · AI agents · Google Apps Script · Postman · Git</p>
+              </div>
+            </div>
           </div>
 
-          <div class="card skill-group">
-            <h3>Commerce platform</h3>
-            <ul class="tags">
-              <li>VTEX IO</li>
-              <li>FastStore</li>
-              <li>Composable &amp; headless</li>
-              <li>Intelligent Search</li>
-              <li>OMS &amp; logistics</li>
-              <li>Marketplace integrations</li>
-              <li>Solution design</li>
-              <li>REST APIs</li>
-              <li>GraphQL</li>
-            </ul>
-          </div>
-
-          <div class="card skill-group">
-            <h3>Diagnostics &amp; data</h3>
-            <ul class="tags">
-              <li>OpenSearch</li>
-              <li>Grafana</li>
-              <li>SQL</li>
-              <li>Looker Studio</li>
-              <li>Google Analytics</li>
-              <li>Fraud prevention</li>
-            </ul>
-          </div>
-
-          <div class="card skill-group">
-            <h3>AI &amp; automation</h3>
-            <ul class="tags">
-              <li>Claude Code</li>
-              <li>AI agents</li>
-              <li>Google Apps Script</li>
-              <li>Postman</li>
-              <li>Git</li>
-            </ul>
+          <div id="education" data-nav-section class="colophon-zone" data-reveal>
+            <h2 class="section-heading">Education</h2>
+            <div class="edu-stack">
+              <div class="edu-block">
+                <p class="edu-label">Degree</p>
+                <p class="item-title">Bachelor's in Economics</p>
+                <p class="item-meta">Universidade Presbiteriana Mackenzie</p>
+              </div>
+              <div class="edu-block">
+                <p class="edu-label">Certification</p>
+                <p class="item-title">Commerce Management Certification, Level 2</p>
+                <p class="item-meta">EICOM Institute · VTEX Academy · 2026</p>
+              </div>
+              <div class="edu-block">
+                <p class="edu-label">Languages</p>
+                <ul class="lang-list">
+                  <li><strong>Portuguese</strong> native</li>
+                  <li><strong>English</strong> bilingual</li>
+                  <li><strong>Spanish</strong> conversational</li>
+                  <li><strong>Italian</strong> conversational</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- EDUCATION -->
-    <section id="education" aria-labelledby="education-title">
+    <!-- BAND 6: CONTACT (Warm Paper) -->
+    <section id="contact" data-nav-section class="contact-band band--paper" aria-labelledby="contact-title">
       <div class="container">
-        <header class="section-head">
-          <p class="section-index">04</p>
-          <h2 id="education-title">Education</h2>
-        </header>
-
-        <div class="edu-grid">
-          <div class="card">
-            <h3 class="subhead">Degree</h3>
-            <p class="item-title">Bachelor's in Economics</p>
-            <p class="item-meta">Universidade Presbiteriana Mackenzie</p>
+        <div class="contact-grid" data-reveal>
+          <div>
+            <h2 id="contact-title" class="contact-heading">Let's talk commerce, tech, or anything in between.</h2>
+            <div class="contact-actions">
+              <a href="mailto:pedro.amodeo@outlook.com" class="contact-email-link">pedro.amodeo@outlook.com</a>
+              <button type="button" class="copy-email-btn" data-email="pedro.amodeo@outlook.com" aria-live="polite">Copy email</button>
+            </div>
           </div>
-          <div class="card">
-            <h3 class="subhead">Certification</h3>
-            <p class="item-title">Commerce Management Certification, Level 2</p>
-            <p class="item-meta">EICOM Institute · VTEX Academy · 2026</p>
-          </div>
-          <div class="card">
-            <h3 class="subhead">Languages</h3>
-            <ul class="lang-list">
-              <li><strong>Portuguese</strong> native</li>
-              <li><strong>English</strong> bilingual</li>
-              <li><strong>Spanish</strong> conversational</li>
-              <li><strong>Italian</strong> conversational</li>
-            </ul>
+          <div class="contact-meta">
+            <a href="https://www.linkedin.com/in/phamodeo/" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn <span class="arrow-cue" aria-hidden="true">↗</span></a>
+            <p class="contact-location">São Paulo, Brazil</p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <p class="section-index">05</p>
-        <h2 id="contact-title">Let's talk commerce, tech, or anything in between.</h2>
-        <div class="contact-links">
-          <a href="mailto:pedro.amodeo@outlook.com" class="btn btn-primary">pedro.amodeo@outlook.com</a>
-          <a href="https://www.linkedin.com/in/phamodeo/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
-        </div>
-        <p class="contact-location">São Paulo, Brazil</p>
       </div>
     </section>
 

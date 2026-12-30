@@ -5,18 +5,11 @@
   <meta name="viewport" content="width=1200">
   <title>OG Image, Pedro Amodeo</title>
   <!--
-    Source for og-image.png (1200x630). Render with headless Chrome against the
-    local server so fonts and the photo load:
-    chrome --headless=new --window-size=1200,630 --screenshot=og-image.png http://localhost:3000/og-image.html
-
-    Purpose: the card sits next to Pedro's avatar, name and headline on LinkedIn,
-    so it does not repeat them. It promises what the site has that the profile
-    doesn't: the cases. LinkedIn shows it at ~550px (web) and ~350px (app),
-    so every text line is 36px or larger here and colors are high contrast.
+    Source for og-image.png (1200x630). Matches the Warm Paper + Dark Ink Editorial Tech palette.
   -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -24,7 +17,7 @@
       width: 1200px;
       height: 630px;
       overflow: hidden;
-      background: #2C313B;
+      background: #F6F3EC;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -37,54 +30,52 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding: 0 48px 0 76px;
+      padding: 0 56px 0 76px;
     }
 
     .headline {
-      font-family: 'Sora', sans-serif;
-      font-size: 56px;
-      font-weight: 700;
-      color: #F7F5F8;
-      letter-spacing: -0.03em;
-      line-height: 1.05;
+      font-family: 'Instrument Sans', sans-serif;
+      font-size: 58px;
+      font-weight: 600;
+      color: #161719;
+      letter-spacing: -0.035em;
+      line-height: 1.04;
     }
 
     .nowrap { white-space: nowrap; }
 
     .divider {
-      width: 96px;
-      height: 6px;
-      border-radius: 3px;
-      background: #E489A0;
-      margin: 40px 0 34px;
+      width: 84px;
+      height: 4px;
+      background: #8A3050;
+      margin: 38px 0 34px;
     }
 
     .topics {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
     }
 
     .topics li {
-      font-family: 'DM Sans', sans-serif;
-      font-size: 40px;
+      font-family: 'Instrument Sans', sans-serif;
+      font-size: 36px;
       font-weight: 500;
-      color: #F7F5F8;
-      letter-spacing: -0.01em;
+      color: #3C4048;
+      letter-spacing: -0.02em;
       line-height: 1.15;
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 18px;
     }
 
     .topics li::before {
       content: '';
       flex: none;
       width: 14px;
-      height: 14px;
-      border-radius: 50%;
-      background: #E489A0;
+      height: 3px;
+      background: #8A3050;
     }
 
     .photo {
