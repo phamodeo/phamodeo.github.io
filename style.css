@@ -109,7 +109,19 @@ h1, h2, h3, h4 {
   text-wrap: balance;
 }
 
-p { text-wrap: pretty; }
+p, li, dd, figcaption { text-wrap: pretty; }
+
+.hero-tagline,
+.section-lede,
+.how-anchor-note,
+.employer-meta,
+.cs-summary,
+.case-outcome,
+.cs-quote,
+.cs-pullquote,
+.cs-cover-split-quote {
+  text-wrap: balance;
+}
 
 :focus-visible {
   outline: 2px solid var(--accent);
@@ -1200,6 +1212,27 @@ p { text-wrap: pretty; }
   color: var(--text-body);
 }
 
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 0.25rem;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text-body);
+}
+
+.skill-list li {
+  white-space: nowrap;
+}
+
+.skill-list li:not(:last-child)::after {
+  content: '·';
+  display: inline-block;
+  margin: 0 0.5rem;
+  color: var(--text-secondary);
+  opacity: 0.65;
+}
+
 /* Education open editorial stack (ZERO cards) */
 .edu-stack {
   display: flex;
@@ -1434,8 +1467,8 @@ p { text-wrap: pretty; }
 
 .cs-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(240px, 0.6fr);
-  gap: clamp(2rem, 5vw, 4.5rem);
+  grid-template-columns: minmax(0, 1.25fr) minmax(290px, 0.75fr);
+  gap: clamp(2rem, 4.5vw, 4rem);
   align-items: end;
 }
 
@@ -1465,7 +1498,7 @@ p { text-wrap: pretty; }
   padding: 0.8rem 0;
   border-bottom: 1px solid var(--border);
   display: grid;
-  grid-template-columns: 88px minmax(0, 1fr);
+  grid-template-columns: 78px minmax(0, 1fr);
   gap: 0.75rem;
   align-items: baseline;
 }
@@ -2156,6 +2189,11 @@ p { text-wrap: pretty; }
   color: var(--text-primary);
 }
 
+.cs-steps li:last-child .cs-quote {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
 /* Warm Tonal Outcomes Band ("What changed") */
 .cs-outcomes-band {
   padding: clamp(3.5rem, 7.5vh, 5.5rem) 0;
@@ -2177,6 +2215,7 @@ p { text-wrap: pretty; }
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
+  max-width: 60ch;
 }
 
 .cs-outcome-item strong {
@@ -2202,20 +2241,23 @@ p { text-wrap: pretty; }
   margin-bottom: var(--space-5);
 }
 
+.cs-body + .cs-contact-wrap {
+  margin-top: var(--space-5);
+}
+
 .cs-contact {
   padding: clamp(2rem, 4.5vw, 3.25rem);
   background: var(--dark-bg);
   color: var(--dark-text);
   border-radius: var(--radius-sharp);
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
   gap: var(--space-4);
-  flex-wrap: wrap;
 }
 
 .cs-contact-copy {
-  max-width: 48ch;
+  max-width: 40ch;
 }
 
 .cs-contact h2 {
@@ -2229,10 +2271,20 @@ p { text-wrap: pretty; }
 }
 
 .cs-contact-links {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem 1rem;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  min-width: 280px;
+}
+
+.cs-contact-links .btn-primary {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.cs-contact-links .copy-email-btn,
+.cs-contact-links .btn-secondary {
+  width: 100%;
 }
 
 .cs-contact .btn-primary {
@@ -2502,6 +2554,18 @@ p { text-wrap: pretty; }
   .employer-panel-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-2);
+  }
+
+  .employer:not(.employer--mobile-collapsible) .employer-body > .role:only-child .role-period {
+    display: none;
+  }
+
+  .cs-contact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cs-contact-links {
+    min-width: 0;
   }
 
   .employer--mobile-collapsible {
@@ -3214,6 +3278,10 @@ p { text-wrap: pretty; }
     width: 82px;
   }
 
+  .cs-topbar-meta {
+    font-size: var(--fs-xs);
+  }
+
   .cs-steps li {
     padding: 1.35rem 0;
   }
@@ -3266,6 +3334,10 @@ p { text-wrap: pretty; }
   .agent-io,
   .hero-actions {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .skill-list li {
+    white-space: normal;
   }
 
   .contact-meta {
