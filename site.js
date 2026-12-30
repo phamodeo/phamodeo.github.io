@@ -163,6 +163,57 @@
     });
   }
 
+  // 3c. Easter egg: flip Hero portrait to reveal LinkedIn Business Card QR code.
+  var qrFlipBtn = document.querySelector('[data-qr-flip]');
+  if (qrFlipBtn) {
+    var qrBack = qrFlipBtn.querySelector('.hero-card-back');
+    var qrModal = document.getElementById('qr-modal');
+    var qrModalOverlay = document.querySelector('.qr-modal-overlay');
+    var qrModalClose = document.querySelector('.qr-modal-close');
+    var qrMobileMq = window.matchMedia ? window.matchMedia('(max-width: 768px)') : null;
+
+    function isCompactPortrait() {
+      return qrMobileMq ? qrMobileMq.matches : window.innerWidth <= 768;
+    }
+
+    function setQrModalOpen(open) {
+      if (!qrModal || !qrModalOverlay) return;
+      body.classList.toggle('qr-modal-open', open);
+      qrModal.setAttribute('aria-hidden', String(!open));
+      qrModal.toggleAttribute('inert', !open);
+      qrFlipBtn.setAttribute('aria-pressed', String(open));
+      if (open) {
+        setTimeout(function () { if (qrModalClose) qrModalClose.focus(); }, 60);
+      } else {
+        qrFlipBtn.focus();
+      }
+    }
+
+    qrFlipBtn.addEventListener('click', function () {
+      if (isCompactPortrait() && qrModal) {
+        setQrModalOpen(!body.classList.contains('qr-modal-open'));
+      } else {
+        var flipped = qrFlipBtn.classList.toggle('is-flipped');
+        qrFlipBtn.setAttribute('aria-pressed', String(flipped));
+        if (qrBack) qrBack.setAttribute('aria-hidden', String(!flipped));
+      }
+    });
+
+    if (qrModalClose) qrModalClose.addEventListener('click', function () { setQrModalOpen(false); });
+    if (qrModalOverlay) qrModalOverlay.addEventListener('click', function () { setQrModalOpen(false); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      if (body.classList.contains('qr-modal-open')) {
+        setQrModalOpen(false);
+      } else if (qrFlipBtn.classList.contains('is-flipped')) {
+        qrFlipBtn.classList.remove('is-flipped');
+        qrFlipBtn.setAttribute('aria-pressed', 'false');
+        if (qrBack) qrBack.setAttribute('aria-hidden', 'true');
+      }
+    });
+  }
+
   // 4. Quick copy-email feedback (home and case pages).
   if (navigator.clipboard) {
     document.querySelectorAll('.copy-email-btn').forEach(function (copyBtn) {

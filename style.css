@@ -91,7 +91,8 @@ body {
 }
 
 body.nav-open,
-body.chapter-sheet-open { overflow: hidden; }
+body.chapter-sheet-open,
+body.qr-modal-open { overflow: hidden; }
 
 ul, ol { list-style: none; }
 a { color: inherit; text-decoration: none; }
@@ -573,17 +574,136 @@ p, li, dd, figcaption { text-wrap: pretty; }
 }
 
 .hero-photo-frame {
+  border-radius: var(--radius-sharp);
+  perspective: 1100px;
+}
+
+.hero-card {
+  appearance: none;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--radius-sharp);
+}
+
+.hero-card-inner {
+  position: relative;
+  display: grid;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  transform-style: preserve-3d;
+  transition: transform 0.72s var(--ease-out-expo);
+}
+
+.hero-card.is-flipped .hero-card-inner {
+  transform: rotateY(180deg);
+}
+
+.hero-card-face {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
   border-radius: var(--radius-sharp);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.hero-card-front {
   background: var(--photo-backdrop);
 }
 
 .hero-photo {
   width: 100%;
-  height: auto;
+  height: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   display: block;
+}
+
+.hero-card-back {
+  transform: rotateY(180deg);
+  background: var(--dark-bg);
+  color: var(--dark-text);
+  border: 1px solid var(--dark-border-strong);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.qr-card-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--dark-border);
+}
+
+.qr-card-kicker {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dark-accent);
+}
+
+.qr-card-handle {
+  font-size: var(--fs-xs);
+  color: var(--dark-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.qr-card-code {
+  width: 100%;
+  max-width: 196px;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-sharp);
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+
+.qr-card-code img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.qr-card-foot {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--dark-border);
+}
+
+.qr-card-foot strong {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--dark-text);
+}
+
+.qr-card-foot span {
+  font-size: 0.75rem;
+  color: var(--dark-muted);
+}
+
+/* Mobile QR Business Card modal (hidden on desktop & by default) */
+.qr-modal-overlay,
+.qr-modal {
+  display: none;
 }
 
 .hero-photo-caption {
@@ -1420,6 +1540,8 @@ p, li, dd, figcaption { text-wrap: pretty; }
   .read-progress { display: none; }
   .case-photo,
   .arrow-cue,
+  .hero-card-inner,
+  .qr-modal-card,
   .employer-panel,
   .employer-toggle-icon,
   .employer-toggle-icon::before,
@@ -2869,6 +2991,118 @@ p, li, dd, figcaption { text-wrap: pretty; }
     object-position: center 15%;
   }
 
+  /* On compact mobile portrait, open large scannable Business Card modal on tap */
+  .qr-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 210;
+    background: rgba(22, 23, 25, 0.62);
+  }
+
+  .qr-modal-open .qr-modal-overlay {
+    display: block;
+  }
+
+  .qr-modal {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    z-index: 220;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    pointer-events: none;
+    visibility: hidden;
+    perspective: 1100px;
+  }
+
+  .qr-modal-open .qr-modal {
+    pointer-events: auto;
+    visibility: visible;
+  }
+
+  .qr-modal-card {
+    width: min(320px, 88vw);
+    background: var(--dark-bg);
+    color: var(--dark-text);
+    border: 1px solid var(--dark-border-strong);
+    border-radius: var(--radius-sm);
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    opacity: 0;
+    transform: rotateY(-24deg) scale(0.92);
+    transition: transform 0.45s var(--ease-out-expo), opacity 0.28s ease;
+  }
+
+  .qr-modal-open .qr-modal-card {
+    opacity: 1;
+    transform: rotateY(0) scale(1);
+  }
+
+  .qr-modal-head {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-bottom: 0.85rem;
+    border-bottom: 1px solid var(--dark-border);
+  }
+
+  .qr-modal-name {
+    margin-top: 0.2rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--dark-text);
+  }
+
+  .qr-modal-close {
+    appearance: none;
+    background: none;
+    border: 1px solid var(--dark-border);
+    border-radius: var(--radius-sm);
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    font: inherit;
+    font-size: 1rem;
+    color: var(--dark-body);
+    cursor: pointer;
+  }
+
+  .qr-modal-code {
+    width: 224px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: var(--radius-sharp);
+    overflow: hidden;
+    background: var(--bg-primary);
+  }
+
+  .qr-modal-code img {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  .qr-modal-caption {
+    font-size: var(--fs-sm);
+    color: var(--dark-muted);
+    text-align: center;
+  }
+
+  .qr-modal-link {
+    width: 100%;
+    min-height: 46px;
+    background: var(--dark-text);
+    color: var(--dark-bg);
+  }
+
   .hero-photo-caption {
     grid-column: 1 / -1;
     grid-row: 2;
@@ -3385,6 +3619,7 @@ p, li, dd, figcaption { text-wrap: pretty; }
 
   .site-header, .nav-drawer, .nav-overlay, .skip-link,
   .mobile-bar, .chapter-sheet, .chapter-sheet-overlay, .employer-mobile-heading, .escalation-mobile,
+  .hero-card-back, .qr-modal, .qr-modal-overlay,
   .hero-actions, .footer, .contact-band, .case-media,
   .cs-figure, .cs-cover-wrap, .cs-rail, .cs-contact-wrap, .cs-more, .employer-toggle-icon,
   .exp-hint, .copy-email-btn {

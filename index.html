@@ -93,7 +93,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -152,8 +152,28 @@
 
           <figure class="hero-figure">
             <div class="hero-photo-frame">
-              <img class="hero-photo" src="img/pedro-amodeo.webp" width="640" height="800"
-                   alt="Pedro Amodeo, smiling, in front of a dark gray background" fetchpriority="high">
+              <button type="button" class="hero-card" data-qr-flip aria-pressed="false" aria-label="Flip portrait to reveal LinkedIn Business Card QR code">
+                <span class="hero-card-inner">
+                  <span class="hero-card-face hero-card-front">
+                    <img class="hero-photo" src="img/pedro-amodeo.webp" width="640" height="800"
+                         alt="Pedro Amodeo, smiling, in front of a dark gray background" fetchpriority="high">
+                  </span>
+                  <span class="hero-card-face hero-card-back" aria-hidden="true">
+                    <span class="qr-card-top">
+                      <span class="qr-card-kicker">LinkedIn</span>
+                      <span class="qr-card-handle">in/phamodeo</span>
+                    </span>
+                    <span class="qr-card-code">
+                      <img src="img/linkedin-qr.webp" width="516" height="516" loading="lazy" decoding="async"
+                           alt="QR code for Pedro Amodeo LinkedIn Business Card">
+                    </span>
+                    <span class="qr-card-foot">
+                      <strong>LinkedIn Business Card</strong>
+                      <span>Scan to connect · Click to flip</span>
+                    </span>
+                  </span>
+                </span>
+              </button>
             </div>
             <figcaption class="hero-photo-caption">
               <strong>Client Success Technical Manager</strong>
@@ -598,6 +618,26 @@
     </a>
   </nav>
 
-  <script src="site.js?v=2" defer></script>
+  <!-- Mobile QR Business Card sheet (opens when tapping compact portrait on mobile) -->
+  <div class="qr-modal-overlay" aria-hidden="true"></div>
+  <div class="qr-modal" id="qr-modal" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title" aria-hidden="true" inert>
+    <div class="qr-modal-card">
+      <div class="qr-modal-head">
+        <div>
+          <p class="qr-card-kicker">LinkedIn Business Card</p>
+          <p class="qr-modal-name" id="qr-modal-title">Pedro Amodeo</p>
+        </div>
+        <button type="button" class="qr-modal-close" aria-label="Close QR code">✕</button>
+      </div>
+      <div class="qr-modal-code">
+        <img src="img/linkedin-qr.webp" width="516" height="516" loading="lazy" decoding="async"
+             alt="QR code for Pedro Amodeo LinkedIn Business Card">
+      </div>
+      <p class="qr-modal-caption">Scan to connect on LinkedIn</p>
+      <a href="https://www.linkedin.com/in/phamodeo/" target="_blank" rel="noopener noreferrer" class="btn btn-primary qr-modal-link">Open LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <script src="site.js?v=3" defer></script>
 </body>
 </html>
